@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cvAddUser"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="4dp">
+
+    <TextView
+        android:id="@+id/tvNoUnitsAdded"
+        android:visibility="gone"
+        style="@style/Body1TextView"
+        android:layout_marginVertical="14dp"
+        android:layout_marginStart="12dp"
+        android:layout_gravity="center"
+        android:text="@string/noUnitsAdded"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="@color/primaryTextColor" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/profile_texts_bg"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvUnitName"
+            style="@style/Body1TextView"
+            android:layout_marginVertical="8dp"
+            android:layout_marginStart="12dp"
+            android:layout_centerVertical="true"
+            android:text="@string/nameHintSupplier"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/primaryTextColor" />
+
+        <ImageView
+            android:id="@+id/ivDelete"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginVertical="8dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:background="@drawable/account_icons_bg"
+            android:layout_marginEnd="12dp"
+            android:src="@drawable/delete_suppliers" />
+
+<!--        <ImageView-->
+<!--            android:id="@+id/ivDeleteCategory"-->
+<!--            android:layout_width="28dp"-->
+<!--            android:layout_height="28dp"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:layout_marginTop="12dp"-->
+<!--            android:layout_marginEnd="16dp"-->
+<!--            android:background="@drawable/account_icons_bg"-->
+<!--            android:elevation="4dp"-->
+<!--            android:padding="8dp"-->
+<!--            android:layout_below="@id/tvCategoryTitle"-->
+<!--            android:src="@drawable/delete_category" />-->
+        <ImageView
+            android:id="@+id/ivEditUnit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginVertical="8dp"
+            android:layout_toStartOf="@id/ivDelete"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:background="@drawable/account_icons_bg"
+            android:layout_marginEnd="18dp"
+            android:src="@drawable/edit_category" />
+
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

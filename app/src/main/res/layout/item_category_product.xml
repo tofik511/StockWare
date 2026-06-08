@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:descendantFocusability="beforeDescendants"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:background="@drawable/rectangle"
+    >
+
+    <TextView
+        android:id="@+id/etSrNo"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:textColor="@android:color/black"
+        android:layout_width="42dp"
+        android:layout_marginStart="12dp"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"/>
+
+    <EditText
+        android:id="@+id/etProductName"
+       android:paddingHorizontal="12dp"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:maxLength="50"
+        android:inputType="text"
+        android:imeOptions="actionDone"
+        android:layout_width="192dp"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890,./()&amp;*!-: $_,%#"
+        android:paddingVertical="12dp"
+        android:background="@null"
+        android:singleLine="true"
+        android:hint="@string/productName"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+        android:theme="@style/EditTextTheme" />
+
+
+    <EditText
+        android:id="@+id/etProductQty"
+        android:fontFamily="@font/proximanova_regular"
+        android:inputType="number"
+        android:maxLength="7"
+        android:hint="@string/enter"
+        android:singleLine="true"
+        android:layout_width="108dp"
+        android:paddingHorizontal="12dp"
+        android:ems="7"
+        android:digits="0123456789."
+        android:imeOptions="actionDone"
+        android:background="@null"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+        android:theme="@style/EditTextTheme" />
+    <TextView
+        android:id="@+id/tvUnits"
+        android:paddingHorizontal="12dp"
+        android:fontFamily="@font/proximanova_regular"
+        android:hint="@string/select"
+        android:layout_width="88dp"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+        android:textColor="@color/primaryTextColor"
+        app:drawableRightCompat="@drawable/drop_down_create_order" />
+    <TextView
+        android:id="@+id/tvColorItem"
+        android:paddingHorizontal="12dp"
+        android:fontFamily="@font/proximanova_regular"
+        android:hint="@string/select"
+        android:layout_width="82dp"
+        app:drawableRightCompat="@drawable/drop_down_create_order"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+        android:textColor="@color/primaryTextColor" />
+
+<!--    <androidx.appcompat.widget.AppCompatCheckBox-->
+<!--        android:id="@+id/checkbox"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--       />-->
+
+
+    <TextView
+        android:id="@+id/tvDelete"
+        android:paddingHorizontal="12dp"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:text="@string/delete"
+        android:layout_width="78dp"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+        android:textColor="@color/colorAccent" />
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvDuplicate"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:fontFamily="@font/proxima_nova_bold"-->
+<!--        android:text="@string/duplicate"-->
+<!--        android:padding="4dp"-->
+<!--        android:textAppearance="@style/TextAppearance.AppCompat.Caption"-->
+<!--        android:textColor="@color/colorAccent" />-->
+
+</TableRow>
+

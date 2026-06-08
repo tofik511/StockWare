@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp"
+        >
+    <TextView
+        android:id="@+id/tvCategory"
+        style="@style/SubheadTextView"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="8dp"
+
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/catAsc" />
+
+    <View
+        android:id="@+id/divider1"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory" />
+
+    <TextView
+        android:id="@+id/tvCategory2"
+        style="@style/SubheadTextView"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_below="@id/divider1"
+        android:visibility="gone"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/catDsc" />
+
+    <View
+        android:id="@+id/divider2"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:visibility="gone"
+        android:layout_below="@id/tvCategory2" />
+
+    <TextView
+        android:id="@+id/tvCategory3"
+        style="@style/SubheadTextView"
+        android:layout_below="@id/divider2"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/proAsc" />
+
+    <View
+        android:id="@+id/divider3"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory3" />
+
+    <TextView
+        android:id="@+id/tvCategory4"
+        style="@style/SubheadTextView"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:layout_below="@id/divider3"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/proDsc" />
+
+    <View
+        android:id="@+id/divider4"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory4" />
+    <TextView
+        android:id="@+id/tvCategory5"
+        style="@style/SubheadTextView"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/divider4"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/recAsc" />
+
+    <View
+        android:id="@+id/divider5"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory5" />
+
+    <TextView
+        android:id="@+id/tvCategory6"
+        style="@style/SubheadTextView"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="8dp"
+        android:layout_below="@id/divider5"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/recDsc" />
+
+    <View
+        android:id="@+id/divider6"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory6" />
+
+    <TextView
+        android:id="@+id/tvCategory7"
+        style="@style/SubheadTextView"
+        android:layout_below="@id/divider6"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/purAsc" />
+
+    <View
+        android:id="@+id/divider7"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory7" />
+
+    <TextView
+        android:id="@+id/tvCategory8"
+        style="@style/SubheadTextView"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:layout_below="@id/divider7"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/purDsc" />
+    <View
+        android:id="@+id/divider8"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory8" />
+
+    <TextView
+        android:id="@+id/tvCategory9"
+        style="@style/SubheadTextView"
+        android:layout_width="match_parent"
+        android:layout_below="@id/divider8"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/reqAsc" />
+
+    <View
+        android:id="@+id/divider9"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+        android:layout_below="@id/tvCategory9" />
+
+    <TextView
+        android:id="@+id/tvCategory10"
+        style="@style/SubheadTextView"
+        android:layout_width="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:layout_below="@id/divider9"
+        android:fontFamily="@font/proximanova_regular"
+        android:text="@string/reqDsc" />
+
+    <View
+        android:id="@+id/divider10"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/strokeColor"
+        android:layout_marginVertical="4dp"
+       android:layout_below="@id/tvCategory10" />
+
+    <RadioGroup
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:checkedButton="@id/radiobtn1">
+
+        <RadioButton
+            android:id="@+id/radiobtn1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_marginVertical="16dp"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:visibility="gone"
+            android:layout_marginVertical="8dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="8dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="16dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+        <RadioButton
+            android:id="@+id/radiobtn5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_marginVertical="8dp"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="16dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="8dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="16dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+        <RadioButton
+            android:id="@+id/radiobtn9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="8dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+
+        <RadioButton
+            android:id="@+id/radiobtn10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="0.75"
+            android:scaleY="0.75"
+            android:layout_marginVertical="16dp"
+            android:buttonTint="@color/secondaryTextColor"
+            android:layout_gravity="end" />
+
+    </RadioGroup>
+    </RelativeLayout>
+    </ScrollView>
+</LinearLayout>

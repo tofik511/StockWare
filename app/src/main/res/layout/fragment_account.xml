@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/common_toolbar" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="12dp">
+
+        <ImageView
+            android:id="@+id/ivProfilePic"
+            android:layout_width="102dp"
+            android:layout_height="102dp"
+            android:layout_marginVertical="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/circular_placeholder"
+            android:background="@drawable/pic_bg_red_stroke"
+            android:padding="6dp" />
+        <TextView
+            android:id="@+id/tvProfilePic"
+            android:layout_width="102dp"
+            android:layout_height="102dp"
+            android:layout_marginVertical="2dp"
+            android:fontFamily="@font/proxima_nova_bold"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            android:textColor="@color/primaryTextColor"
+            android:background="@drawable/circle"
+            android:visibility="gone"
+            android:padding="6dp" />
+
+        <ImageView
+            android:id="@+id/ivChoosePic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignEnd="@id/ivProfilePic"
+            android:layout_alignBottom="@id/ivProfilePic"
+            android:background="@drawable/circular_placeholder"
+            android:backgroundTint="@android:color/white"
+            android:visibility="gone"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:src="@drawable/add_image_my_account" />
+
+        <TextView
+            android:id="@+id/tvName"
+            style="@style/SubheadTextView"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:fontFamily="@font/proxima_nova_bold"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="20dp"
+            android:paddingStart="0dp"
+            android:maxLength="30"
+            android:layout_toEndOf="@id/ivProfilePic"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" />
+        <TextView
+            android:id="@+id/tvPhoneNumber"
+            style="@style/Body1TextView"
+            android:layout_alignStart="@id/tvName"
+           android:layout_below="@+id/tvName"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:paddingEnd="12dp"
+            android:drawableStart="@drawable/call_suppliers"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/greenColor" />
+<!--        <ImageView-->
+<!--            android:id="@+id/ivEditCategory"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginHorizontal="12dp"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:background="@drawable/account_icons_bg"-->
+<!--            android:elevation="4dp"-->
+<!--            android:layout_below="@id/etName"-->
+<!--            android:padding="8dp"-->
+<!--            android:src="@drawable/edit_template" />-->
+        <TextView
+            android:id="@+id/tvEmail"
+            style="@style/TitleTextView"
+            android:layout_below="@id/tvPhoneNumber"
+            android:layout_alignStart="@id/tvPhoneNumber"
+            android:fontFamily="@font/proximanova_regular"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/secondaryTextColor" />
+
+
+    </RelativeLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp"
+        android:scrollbars="none">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvAddUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp"
+        android:visibility="gone"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:id="@+id/rlAddUser"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivAddUser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="8dp"
+                android:src="@drawable/add_user_account" />
+
+            <TextView
+                android:id="@+id/tvAddUser"
+                style="@style/SubheadTextView"
+                android:layout_centerVertical="true"
+                android:drawableEnd="@drawable/next_my_account"
+                android:layout_width="match_parent"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="8dp"
+                android:layout_toEndOf="@id/ivAddUser"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:text="@string/addAUser" />
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvAddUnits"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:id="@+id/rlAddUnits"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivAddUnits"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="8dp"
+                android:src="@drawable/units_icon" />
+
+            <TextView
+                android:id="@+id/tvAddUnits"
+                style="@style/SubheadTextView"
+                android:layout_width="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="8dp"
+                android:layout_toEndOf="@id/ivAddUnits"
+                android:drawableEnd="@drawable/next_my_account"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:gravity="center_vertical"
+                android:paddingEnd="8dp"
+                android:text="@string/units" />
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvMySubscription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="6dp"
+        android:visibility="gone"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:id="@+id/rlMySubs"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivMySubscription"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="6dp"
+                android:src="@drawable/subscription_my_account" />
+
+            <TextView
+                android:id="@+id/tvSubscription"
+                style="@style/SubheadTextView"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="12dp"
+                android:layout_toEndOf="@id/ivMySubscription"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:text="@string/mySubscription" />
+
+            <TextView
+                android:id="@+id/tvRenewDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignStart="@id/tvSubscription"
+                android:layout_below="@id/tvSubscription"
+                android:layout_marginEnd="16dp"
+                android:text="@string/subscriptionRenew"
+                android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                android:textColor="@color/hintTextColor" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:padding="8dp"
+                android:src="@drawable/next_my_account" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvAddSupplier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="6dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:id="@+id/rlAddSupplier"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivAddSuplier"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="8dp"
+                android:src="@drawable/add_supplier_account" />
+
+            <TextView
+                android:id="@+id/tvAddSupplier"
+                style="@style/SubheadTextView"
+                android:layout_width="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"
+                android:drawableEnd="@drawable/next_my_account"
+                android:paddingEnd="8dp"
+                android:layout_toEndOf="@id/ivAddSuplier"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:text="@string/addSupplier" />
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvHelpFq"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="6dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivHelpFq"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="6dp"
+                android:src="@drawable/faq_icon" />
+
+            <TextView
+                style="@style/SubheadTextView"
+                android:layout_width="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"
+                android:layout_toEndOf="@id/ivHelpFq"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:text="@string/helpfaq"
+                android:drawableEnd="@drawable/next_my_account"
+                android:paddingEnd="8dp" />
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvChangePassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="6dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivChangePassword"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="6dp"
+                android:src="@drawable/password_account" />
+
+            <TextView
+                style="@style/SubheadTextView"
+                android:layout_width="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"
+                android:layout_toEndOf="@id/ivChangePassword"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:text="@string/changePassword"
+                android:drawableEnd="@drawable/next_my_account"
+                android:paddingEnd="8dp" />
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="6dp"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="4dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@drawable/profile_texts_bg">
+
+            <ImageView
+                android:id="@+id/ivLogout"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@drawable/account_icons_bg"
+                android:padding="6dp"
+                android:src="@drawable/logout_my_account" />
+
+            <TextView
+                style="@style/SubheadTextView"
+                android:layout_width="match_parent"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="8dp"
+                android:layout_toEndOf="@id/ivLogout"
+                android:gravity="center_vertical"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:text="@string/logOut"
+                android:drawableEnd="@drawable/next_my_account"
+                android:paddingEnd="8dp" />
+
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>

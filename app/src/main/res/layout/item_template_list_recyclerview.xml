@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    android:orientation="vertical">
+
+    <TableLayout
+        android:id="@+id/tlLayout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/red_tr_bg">
+
+        <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:scrollbars="none">
+
+            <TableRow
+                android:id="@+id/trHeaderFields"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/tableRowHeight">
+
+            </TableRow>
+        </HorizontalScrollView>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/tableRowHeight">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_gravity="bottom"
+                android:layout_marginHorizontal="20dp"
+                android:layout_weight="1"
+                android:background="@color/lineColorTableLayout" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/tableRowHeight">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_gravity="bottom"
+                android:layout_marginHorizontal="20dp"
+                android:layout_weight="1"
+                android:background="@color/lineColorTableLayout" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/tableRowHeight"
+            android:minHeight="@dimen/tableRowHeight">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_gravity="bottom"
+                android:layout_marginHorizontal="20dp"
+                android:layout_weight="1"
+                android:background="@color/lineColorTableLayout" />
+        </TableRow>
+    </TableLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:id="@+id/btnSelect"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/buttonHeight"
+            android:layout_marginVertical="24dp"
+            android:layout_weight="1"
+            android:background="@drawable/template_btn"
+            android:clickable="true">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ivSelect"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/check_circle_template" />
+
+                <TextView
+                    android:id="@+id/tvSelectText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/proxima_nova_bold"
+                    android:gravity="center"
+                    android:text="@string/select"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Subhead"
+                    android:textColor="@color/colorAccent" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/btnEdit"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/buttonHeight"
+            android:layout_marginVertical="24dp"
+            android:layout_marginHorizontal="12dp"
+            android:layout_weight="1"
+            android:background="@drawable/template_btn"
+            android:clickable="true">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/edit_template" />
+
+                <TextView
+                    android:id="@+id/btnEditText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/proxima_nova_bold"
+                    android:gravity="center"
+                    android:text="@string/edit"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Subhead"
+                    android:textColor="@color/colorAccent" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/buttonHeight"
+            android:layout_marginVertical="24dp"
+            android:layout_weight="1"
+            android:background="@drawable/template_btn"
+            android:clickable="true">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ivDel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/delete_category"
+                    app:tint="@color/colorAccent" />
+
+                <TextView
+                    android:id="@+id/tvDeleteText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/proxima_nova_bold"
+                    android:gravity="center"
+                    android:text="@string/delete"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Subhead"
+                    android:textColor="@color/colorAccent" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!--        <Button-->
+        <!--            android:id="@+id/btnEdit"-->
+        <!--            android:layout_gravity="center"-->
+        <!--            style="@style/StrokeProximaButton"-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_marginVertical="24dp"-->
+        <!--            android:layout_marginEnd="8dp"-->
+        <!--            android:textAllCaps="false"-->
+        <!--            android:paddingStart="42dp"-->
+        <!--            android:drawablePadding="8dp"-->
+        <!--            android:layout_weight="1"-->
+        <!--            android:layout_marginStart="8dp"-->
+        <!--            android:gravity="center_vertical"-->
+        <!--            android:text="@string/edit"-->
+        <!--            android:drawableStart="@drawable/edit_template"-->
+        <!--            android:background="@drawable/template_btn" />-->
+
+        <!--        <Button-->
+        <!--            android:id="@+id/btnSelect"-->
+        <!--            style="@style/StrokeProximaButton"-->
+        <!--            android:layout_gravity="center"-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_marginVertical="24dp"-->
+        <!--            android:paddingStart="42dp"-->
+        <!--            android:drawablePadding="8dp"-->
+        <!--            android:textAllCaps="false"-->
+        <!--            android:layout_marginStart="8dp"-->
+        <!--            android:layout_weight="1"-->
+        <!--            android:gravity="center_vertical"-->
+        <!--            android:text="@string/select"-->
+        <!--            android:drawableStart="@drawable/check_circle_template"-->
+        <!--            android:background="@drawable/template_btn" />-->
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="12dp"
+        android:background="@color/lineColorTableLayout" />
+
+</LinearLayout>

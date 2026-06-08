@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:orientation="vertical"
+    >
+    <include layout="@layout/common_toolbar"
+        android:id="@+id/commonToolbar"/>
+    <TextView
+        android:id="@+id/tvSelectProducts"
+        style="@style/SubheadTextView"
+        android:textColor="@color/colorAccent"
+        android:layout_gravity="end"
+        android:padding="4dp"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="20dp"
+       android:text="@string/selectAll"/>
+    <include layout="@layout/common_recycler_view" />
+</LinearLayout>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rlField"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp">
+
+    <TextView
+        android:id="@+id/tvFieldName"
+        style="@style/Body1TextView"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:textColor="@color/primaryTextColor" />
+
+    <LinearLayout
+        android:layout_marginTop="12dp"
+        android:layout_alignParentEnd="true"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp">
+
+        <ImageView
+            android:id="@+id/ivEditField"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/account_icons_bg"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:src="@drawable/edit_category" />
+
+        <ImageView
+            android:id="@+id/ivDeleteField"
+            android:layout_width="28dp"
+            android:layout_marginStart="8dp"
+            android:layout_height="28dp"
+            android:layout_marginEnd="4dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/account_icons_bg"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:src="@drawable/delete_category" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvWidth"
+        android:layout_marginTop="2dp"
+        style="@style/Body1TextView"
+        android:layout_below="@id/tvFieldName"
+        android:fontFamily="@font/proximanova_regular"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
+
+    <View
+        android:id="@+id/horizontalDivider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/tvWidth"
+        android:layout_marginTop="16dp"
+        android:background="@color/strokeColor"
+        android:paddingEnd="16dp" />
+
+</RelativeLayout>

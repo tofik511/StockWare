@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:fillViewport="true"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/vpIntroScreens"
+        android:layout_width="match_parent"
+        android:layout_height="386dp"
+        android:layout_marginTop="112dp" />
+
+    <RelativeLayout
+        android:id="@+id/rlDotsIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_below="@id/vpIntroScreens"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="28dp">
+
+        <ImageView
+            android:id="@+id/ivDot2"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerHorizontal="true"
+            android:layout_marginHorizontal="8dp"
+            android:src="@drawable/default_dot" />
+
+        <ImageView
+            android:id="@+id/ivDot3"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_toEndOf="@+id/ivDot2"
+            android:src="@drawable/default_dot" />
+
+        <ImageView
+            android:id="@+id/ivDot1"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_toStartOf="@+id/ivDot2"
+            android:src="@drawable/selected_dot" />
+
+    </RelativeLayout>
+
+        <Button
+            android:id="@+id/btnViewPager"
+            style="@style/SolidProximaButton"
+            android:layout_below="@id/rlDotsIndicator"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/next" />
+    </RelativeLayout>
+</ScrollView>

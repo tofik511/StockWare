@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".fragments.AddUserFragment">
+
+    <include layout="@layout/common_toolbar" />
+
+
+    <TextView
+        android:id="@+id/tvSupplierText"
+        style="@style/Body1TextView"
+        android:layout_width="match_parent"
+        android:textAppearance="@style/TextAppearance.AppCompat.Subhead"
+        android:layout_marginHorizontal="28dp"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/primaryTextColor"
+        android:text="@string/supplierText"
+         />
+    <TextView
+        android:id="@+id/tvSupplierCompanyName"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="28dp"
+        android:text="@string/supplierName"
+        android:textAllCaps="true" />
+
+
+    <EditText
+        android:id="@+id/etSupplierName"
+        style="@style/ProximaEditText"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="2dp"
+        android:maxLength="30"
+        android:inputType="textCapWords|text"
+        android:singleLine="true"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890 _-."
+        android:drawableEnd="@drawable/name_add_supplier"
+        android:hint="@string/supplierName"
+        android:theme="@style/EditTextTheme" />
+
+    <TextView
+        android:id="@+id/tvSupplierCompany"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="28dp"
+        android:text="@string/supplierCompany"
+        android:textAllCaps="true" />
+
+
+    <EditText
+        android:id="@+id/etSupplierCompany"
+        style="@style/ProximaEditText"
+        android:layout_marginHorizontal="20dp"
+        android:maxLength="30"
+        android:layout_marginTop="2dp"
+        android:singleLine="true"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890 _-."
+        android:inputType="textCapWords|text"
+        android:drawableEnd="@drawable/company_add_supplier"
+        android:hint="@string/enterCompanyName"
+        android:theme="@style/EditTextTheme" />
+
+    <TextView
+        android:id="@+id/tvEmail"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/email"
+        android:textAllCaps="true" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        style="@style/ProximaEditText"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="2dp"
+        android:maxLength="70"
+        android:singleLine="true"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890@.+ -_*"
+        android:drawableEnd="@drawable/mail_supplier"
+        android:hint="@string/emailHint"
+        android:inputType="textEmailAddress"
+        android:theme="@style/EditTextTheme" />
+
+    <TextView
+        android:id="@+id/tvPhoneNumber"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="28dp"
+        android:text="@string/phoneNumber"
+        android:textAllCaps="true" />
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="28dp"
+    android:layout_marginTop="2dp"
+    android:orientation="horizontal"
+>
+    <com.rilixtech.widget.countrycodepicker.CountryCodePicker
+        android:id="@+id/ccpPhoneNumber"
+        android:layout_width="wrap_content"
+        android:layout_weight="0"
+        app:ccp_hideNameCode="true"
+        android:layout_gravity="center_vertical"
+        app:ccp_textSize="16sp"
+        app:ccp_defaultNameCode="AU"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etPhoneNumber"
+        style="@style/ProximaEditText"
+        android:inputType="phone"
+        android:maxLength="10"
+        android:digits="1234567890"
+        android:layout_weight="1"
+        android:singleLine="true"
+        android:drawableEnd="@drawable/phone_number_add_supplier"
+        android:hint="@string/enterPhoneNo"
+        android:theme="@style/EditTextTheme" />
+</LinearLayout>
+<!--    <EditText-->
+<!--        android:id="@+id/etPhoneNumber"-->
+<!--        style="@style/ProximaEditText"-->
+<!--        android:layout_marginHorizontal="20dp"-->
+<!--        android:layout_marginTop="2dp"-->
+<!--        android:inputType="phone"-->
+<!--        android:maxLength="10"-->
+<!--        android:digits="1234567890"-->
+<!--        android:singleLine="true"-->
+<!--        android:drawableEnd="@drawable/phone_number_add_supplier"-->
+<!--        android:hint="@string/enterPhoneNo"-->
+<!--        android:theme="@style/EditTextTheme" />-->
+    <Button
+        android:id="@+id/btnDone"
+        style="@style/SolidProximaButton"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="22dp"
+        android:text="@string/submit" />
+</LinearLayout>

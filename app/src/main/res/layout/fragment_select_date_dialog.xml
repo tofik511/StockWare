@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="12dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingBottom="20dp">
+
+        <include
+            android:id="@+id/toolbarLayout"
+            layout="@layout/dialog_toolbar" />
+
+        <TextView
+            android:id="@+id/tvStartDate"
+            style="@style/Body1TextView"
+            android:layout_width="match_parent"
+            android:layout_below="@id/toolbarLayout"
+            android:layout_marginStart="20dp"
+            android:layout_marginVertical="6dp"
+            android:text="@string/startDate"
+            android:textAllCaps="true" />
+
+        <TextView
+            android:id="@+id/tvStartDateSelected"
+            style="@style/SubheadTextView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/editTextHeight"
+            android:layout_below="@id/tvStartDate"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginVertical="6dp"
+            android:background="@drawable/pay_text_bg"
+            android:drawableEnd="@drawable/date_selected_dates"
+            android:drawablePadding="8dp"
+            android:focusable="false"
+            android:fontFamily="@font/proximanova_regular"
+            android:gravity="center_vertical"
+            android:hint="@string/startDate"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+       
+
+        <TextView
+            android:id="@+id/tvEndDate"
+            style="@style/Body1TextView"
+            android:layout_below="@id/tvStartDateSelected"
+            android:layout_marginStart="20dp"
+            android:layout_marginVertical="6dp"
+            android:text="@string/endDate"
+            android:textAllCaps="true" />
+
+        <TextView
+            android:id="@+id/tvEndDateSelected"
+            style="@style/SubheadTextView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/editTextHeight"
+            android:background="@drawable/pay_text_bg"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginVertical="6dp"
+            android:focusable="false"
+            android:drawableEnd="@drawable/date_selected_dates"
+            android:layout_below="@id/tvEndDate"
+            android:paddingEnd="12dp"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:fontFamily="@font/proximanova_regular"
+            android:paddingStart="12dp"
+            android:hint="@string/endDate" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal"
+            android:layout_below="@id/tvEndDateSelected">
+            <Button
+                android:id="@+id/btnClear"
+                style="@style/SolidProximaButton"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="@string/clear" />
+            <Button
+                android:id="@+id/btnSubmit"
+                style="@style/SolidProximaButton"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="@string/submit" />
+
+
+        </LinearLayout>
+
+
+
+
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>

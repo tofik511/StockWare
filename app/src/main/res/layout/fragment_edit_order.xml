@@ -1,0 +1,217 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llTableView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/common_toolbar" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvCategories"
+            style="@style/SubheadTextView"
+            android:layout_marginVertical="4dp"
+            android:layout_marginEnd="12dp"
+            android:layout_weight="0"
+            android:fontFamily="@font/proximanova_regular"
+            android:text="@string/categoriesColon"
+            android:textColor="@color/secondaryTextColor" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!--    <LinearLayout-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginHorizontal="20dp"-->
+    <!--        android:orientation="horizontal">-->
+
+    <!--        <TextView-->
+    <!--            android:id="@+id/tvAvailiabe"-->
+    <!--            style="@style/SubheadTextView"-->
+    <!--            android:layout_marginEnd="12dp"-->
+    <!--            android:fontFamily="@font/proxima_nova_bold"-->
+    <!--            android:text="@string/available"-->
+    <!--            android:textColor="@color/primaryTextColor" />-->
+
+    <!--        <RadioGroup-->
+    <!--            android:id="@+id/radioGroupAvailable"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_marginStart="8dp"-->
+    <!--            android:checkedButton="@id/radioBtnAvailableTrue"-->
+    <!--            android:orientation="horizontal">-->
+
+    <!--            <RadioButton-->
+    <!--                android:id="@+id/radioBtnAvailableTrue"-->
+    <!--                android:layout_width="wrap_content"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:buttonTint="@color/secondaryTextColor"-->
+    <!--                android:scaleX="0.85"-->
+    <!--                android:scaleY="0.85"-->
+    <!--                android:text="@string/trueCheckbox" />-->
+
+    <!--            <RadioButton-->
+    <!--                android:id="@+id/radioBtnAvailableFalse"-->
+    <!--                android:layout_width="wrap_content"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:buttonTint="@color/secondaryTextColor"-->
+    <!--                android:scaleX="0.85"-->
+    <!--                android:scaleY="0.85"-->
+    <!--                android:text="@string/falseCheckbox" />-->
+    <!--        </RadioGroup>-->
+    <!--    </LinearLayout>-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvRequired"
+            style="@style/SubheadTextView"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="@font/proximanova_regular"
+            android:text="@string/requiredColon"
+            android:textColor="@color/secondaryTextColor" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupRequired"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:checkedButton="@id/radioBtnNotSelected"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radioBtnNotSelected"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/colorAccent"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:scaleX="0.85"
+                android:scaleY="0.85"
+                android:text="@string/notSelected"
+                android:textColor="@color/primaryTextColor" />
+
+            <RadioButton
+                android:id="@+id/radioBtnRequired"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/colorAccent"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:scaleX="0.85"
+                android:scaleY="0.85"
+                android:text="@string/yes"
+                android:textColor="@color/primaryTextColor" />
+
+            <RadioButton
+                android:id="@+id/radioBtnNotRequired"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/colorAccent"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:scaleX="0.85"
+                android:scaleY="0.85"
+                android:text="@string/no"
+                android:textColor="@color/primaryTextColor" />
+        </RadioGroup>
+    </LinearLayout>
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="20dp"-->
+<!--        android:orientation="horizontal">-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tvPrdEditing"-->
+<!--            style="@style/SubheadTextView"-->
+<!--            android:layout_marginTop="6dp"-->
+<!--            android:layout_marginEnd="12dp"-->
+<!--            android:fontFamily="@font/proximanova_regular"-->
+<!--            android:text="@string/productEditing"-->
+<!--            android:textColor="@color/secondaryTextColor" />-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvProductEditing"-->
+<!--            style="@style/SubheadTextView"-->
+<!--            android:layout_marginTop="6dp"-->
+<!--            android:layout_marginEnd="12dp"-->
+<!--            android:fontFamily="@font/proximanova_regular"-->
+
+<!--            android:textColor="@color/primaryTextColor" />-->
+<!--        <ImageView-->
+<!--            android:id="@+id/ivProduct"-->
+<!--            android:layout_width="14dp"-->
+<!--            android:visibility="gone"-->
+<!--            android:layout_height="14dp"-->
+<!--            android:layout_marginTop="2dp"-->
+<!--            android:layout_gravity="center_vertical"-->
+<!--            android:background="@drawable/circle_black_border" />-->
+
+<!--    </LinearLayout>-->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="20dp"-->
+<!--        android:orientation="horizontal">-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tvCol"-->
+<!--            style="@style/SubheadTextView"-->
+<!--            android:layout_marginTop="6dp"-->
+<!--            android:layout_marginEnd="12dp"-->
+<!--            android:fontFamily="@font/proximanova_regular"-->
+<!--            android:text="@string/column"-->
+<!--            android:textColor="@color/secondaryTextColor" />-->
+<!--        <TextView-->
+<!--            android:id="@+id/tvColumnNo"-->
+<!--            style="@style/SubheadTextView"-->
+<!--            android:layout_marginTop="6dp"-->
+<!--            android:layout_marginEnd="12dp"-->
+<!--            android:fontFamily="@font/proximanova_regular"-->
+
+<!--            android:textColor="@color/primaryTextColor" />-->
+
+<!--    </LinearLayout>-->
+
+    <com.stockware.fragments.TableCreateOrderLayout
+        android:id="@+id/createTableLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="12dp"
+        android:layout_weight="1" />
+<!--    <com.stockware.fragments.TableFullScrollLayout-->
+<!--        android:id="@+id/createTableLayout"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        android:layout_marginBottom="12dp"-->
+<!--        android:layout_weight="1" />-->
+
+    <EditText
+        android:id="@+id/tvFocus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+</LinearLayout>

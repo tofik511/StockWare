@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/common_toolbar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="-8dp"
+                android:paddingVertical="8dp">
+
+                <RelativeLayout
+                    android:id="@+id/rlBusinessSubscription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="2dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/subscription_red">
+
+                    <ImageView
+                        android:id="@+id/ivBusinessSubscription"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="12dp"
+                        android:src="@drawable/selected_business_subscrption" />
+
+                    <TextView
+                        android:id="@+id/tvBusinessSubsc"
+                        style="@style/Body1TextView"
+                        android:layout_below="@id/ivBusinessSubscription"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginBottom="42dp"
+                        android:gravity="center"
+                        android:text="@string/businessSubscription"
+                        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                        android:textColor="@android:color/white" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rlEnterpriseSubscription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/subscription_white">
+
+                    <ImageView
+                        android:id="@+id/ivEnterpriseSubscription"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="12dp"
+                        android:src="@drawable/unselected_enterprise_subscription" />
+
+                    <TextView
+                        android:id="@+id/tvEnterpriseSubscription"
+                        style="@style/Body1TextView"
+                        android:layout_below="@+id/ivEnterpriseSubscription"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginBottom="42dp"
+                        android:gravity="center"
+                        android:text="@string/enterpriseSubscription"
+                        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                        android:textColor="@color/primaryTextColor" />
+                </RelativeLayout>
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/pay_text_bg"
+                android:paddingVertical="8dp"
+                android:paddingStart="16dp">
+
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radiobtn1"
+                    style="@style/RadioBtnView"
+                    android:layout_marginVertical="4dp"
+                    android:enabled="false" />
+
+                <TextView
+                    android:id="@+id/tvRadioBtn1"
+                    style="@style/RadioBtnTextView"
+                    android:layout_marginVertical="12dp"
+                    android:layout_toEndOf="@id/radiobtn1"
+                    android:text="@string/businessPlanCost" />
+
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radiobtn2"
+                    style="@style/RadioBtnView"
+                    android:layout_below="@id/radiobtn1"
+                    android:enabled="false" />
+
+                <TextView
+                    android:id="@+id/tvRadioBtn2"
+                    style="@style/RadioBtnTextView"
+                    android:layout_below="@id/radiobtn1"
+                    android:layout_marginVertical="8dp"
+                    android:layout_toEndOf="@id/radiobtn2"
+                    android:text="@string/unlimitedUsers" />
+
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radiobtn3"
+                    style="@style/RadioBtnView"
+                    android:layout_below="@id/radiobtn2"
+                    android:layout_marginVertical="4dp"
+                    android:enabled="false" />
+
+                <TextView
+                    android:id="@+id/tvRadioBtn3"
+                    style="@style/RadioBtnTextView"
+                    android:layout_below="@id/radiobtn2"
+                    android:layout_marginVertical="12dp"
+                    android:layout_toEndOf="@id/radiobtn3"
+                    android:text="@string/unlimitedTemplates" />
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radiobtn4"
+                    style="@style/RadioBtnView"
+                    android:layout_below="@id/radiobtn3"
+                    android:layout_marginVertical="4dp"
+                    android:enabled="false" />
+
+                <TextView
+                    android:id="@+id/tvRadioBtn4"
+                    style="@style/RadioBtnTextView"
+                    android:layout_below="@id/radiobtn3"
+                    android:layout_marginVertical="12dp"
+                    android:layout_toEndOf="@id/radiobtn4"
+                    android:text="@string/commentOnOrder" />
+                <com.google.android.material.radiobutton.MaterialRadioButton
+                    android:id="@+id/radiobtn5"
+                    style="@style/RadioBtnView"
+                    android:layout_below="@id/radiobtn4"
+                    android:layout_marginVertical="4dp"
+                    android:enabled="false" />
+
+                <TextView
+                    android:id="@+id/tvRadioBtn5"
+                    style="@style/RadioBtnTextView"
+                    android:layout_below="@id/radiobtn4"
+                    android:layout_marginVertical="12dp"
+                    android:layout_toEndOf="@id/radiobtn5"
+                    android:text="@string/emailOrSms" />
+
+            </RelativeLayout>
+
+
+            <TextView
+                style="@style/Body1TextView"
+                android:layout_marginHorizontal="4dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="@font/proximanova_regular"
+                android:text="@string/ifHavePromoCode" />
+            <TextView
+                style="@style/Body1TextView"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp"
+                android:textAllCaps="true"
+                android:text="@string/promoCode" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etPromoCode"
+                    style="@style/ProximaEditText"
+                    android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890"
+                    android:hint="@string/enterPromoCode"
+
+                    android:inputType="text"
+                    android:paddingBottom="16dp"
+                    android:singleLine="true"
+                    android:theme="@style/EditTextTheme" />
+
+                <TextView
+                    android:id="@+id/tvCheck"
+                    style="@style/Body1TextView"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="16dp"
+                    android:text="@string/check"
+                    android:textAllCaps="true"
+                    android:textColor="@color/colorAccent"
+                    android:theme="@style/EditTextTheme" />
+            </RelativeLayout>
+
+
+            <TextView
+                android:id="@+id/tvTrialPeriod"
+                style="@style/Body1TextView"
+                android:layout_marginHorizontal="4dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="@font/proximanova_regular"
+                android:text="@string/plzEnterCreditCardMsg" />
+
+
+
+            <TextView
+                style="@style/Body1TextView"
+                android:layout_marginTop="8dp"
+                android:layout_marginHorizontal="8dp"
+                android:text="@string/addCreditCard"
+                android:textAllCaps="true" />
+
+
+            <EditText
+                android:id="@+id/etCardNo"
+                style="@style/ProximaEditText"
+                android:drawableEnd="@drawable/credit_card_payment_method"
+                android:hint="@string/enterCreditCard"
+                android:inputType="number"
+                android:paddingBottom="16dp"
+                android:maxLength="16"
+                android:singleLine="true"
+                android:theme="@style/EditTextTheme" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="2dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etCardDate"
+                    style="@style/ProximaEditText"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:hint="@string/creditExpiryDate"
+                    android:maxLength="5"
+                    android:inputType="number"
+                    android:singleLine="true"
+                    android:paddingBottom="16dp"
+                    android:theme="@style/EditTextTheme" />
+
+                <EditText
+                    android:id="@+id/etCvv"
+                    style="@style/ProximaEditText"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:hint="@string/cvv"
+                    android:inputType="numberPassword"
+                    android:maxLength="4"
+                    android:singleLine="true"
+                    android:paddingBottom="16dp"
+                    android:theme="@style/EditTextTheme" />
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/btnNext"
+                style="@style/SolidProximaButton"
+                android:layout_marginTop="24dp"
+                android:text="@string/next" />
+            <TextView
+                android:id="@+id/tvSkip"
+                style="@style/Body1TextView"
+                android:layout_marginVertical="16dp"
+                android:layout_gravity="center"
+                android:text="@string/skip"
+                android:textAllCaps="true"
+                android:textColor="@color/primaryTextColor"
+                android:theme="@style/EditTextTheme" />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

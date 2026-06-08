@@ -1,0 +1,354 @@
+package com.stockware.dialog_fragments
+
+import android.app.Activity
+import android.app.AlertDialog
+import android.content.DialogInterface
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
+import android.os.Build
+import android.os.Bundle
+import android.provider.MediaStore
+import android.util.Log
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.core.app.ActivityCompat
+import androidx.core.content.FileProvider
+import androidx.fragment.app.DialogFragment
+import androidx.localbroadcastmanager.content.LocalBroadcastManager
+import com.stockware.R
+import com.stockware.utils.CommonMethods
+import com.stockware.utils.Constants
+import com.stockware.utils.GlideApp
+import com.stockware.webservices.PojoCreateCategory
+import com.stockware.webservices.PojoUpload
+import com.stockware.webservices.RestClient
+import kotlinx.android.synthetic.main.dialog_toolbar.*
+import kotlinx.android.synthetic.main.fragment_add_category_dialog.*
+import okhttp3.MediaType.Companion.toMediaTypeOrNull
+import okhttp3.MultipartBody
+import okhttp3.RequestBody
+import okhttp3.RequestBody.Companion.asRequestBody
+import retrofit2.Call
+import retrofit2.Callback
+import retrofit2.Response
+import java.io.File
+import java.io.IOException
+
+/*
+    * this is add Category Dialog
+ */
+class AddCategoryDialogFragment : DialogFragment(), View.OnClickListener {
+
+    private var mImagePath = ""
+    private var imageFile: File? = null
+    private var fileName: String? = null
+
+    override fun onCreateView(
+        inflater: LayoutInflater, container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+        dialog!!.window!!.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+        // Inflate the layout for this fragment
+        return inflater.inflate(R.layout.fragment_add_category_dialog, container, false)
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        super.onActivityCreated(savedInstanceState)
+        Log.d("text", etProductName.text.length.toString())
+
+        //setting title of toolbar
+        tvCenter.text = getString(R.string.addCategory)
+        ivCancel.setOnClickListener(this)
+        ivCategory.setOnClickListener(this)
+        btnDone.setOnClickListener(this)
+    }
+
+    override fun onClick(v: View?) {
+        if (v == ivCancel)
+            dismiss()
+        else if (v == ivCategory) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                if (ActivityCompat.checkSelfPermission(
+                        requireContext(),
+                        android.Manifest.permission.CAMERA
+                    )
+                    == PackageManager.PERMISSION_DENIED ||
+                    ActivityCompat.checkSelfPermission(
+                        requireContext(),
+                        android.Manifest.permission.WRITE_EXTERNAL_STORAGE
+                    )
+                    == PackageManager.PERMISSION_DENIED
+                ) {
+                    //permission was not enabled
+                    val permission = arrayOf(
+                        android.Manifest.permission.CAMERA,
+                        android.Manifest.permission.WRITE_EXTERNAL_STORAGE
+                    )
+                    //show popup to request permission
+                    requestPermissions(permission, Constants.PERMISSION_CODE)
+                } else {
+                    //permission already granted
+                    pictureOption()
+                }
+            } else {
+                //system os is < marshmallow
+                pictureOption()
+            }
+        } else if (v == btnDone) {
+            if (etProductName.text.toString().trim().isEmpty())
+                CommonMethods.showToastMessage(
+                    requireContext(),
+                    requireContext().getString(R.string.enterNameMsg)
+                )
+          else  if (!CommonMethods.isNetworkConnected(requireContext()))
+                CommonMethods.showToastMessage(
+                    requireContext(),
+                    requireContext().getString(R.string.networkErrorMsg)
+                )
+
+            else {
+                val hashMap = HashMap<String, String>()
+                hashMap["category_name"] = etProductName.text.toString().trim()
+                if (fileName != null)
+                    hashMap["image"] = fileName!!
+                CommonMethods.showProgressDialog(requireContext())
+                RestClient.get().createCategory(hashMap)
+                    .enqueue(object : Callback<PojoCreateCategory> {
+                        override fun onFailure(
+                            call: Call<PojoCreateCategory>,
+                            t: Throwable
+                        ) {
+                            CommonMethods.dismissProgressDialog()
+                            Log.d("failure ", t.message.toString())
+                        }
+
+                        override fun onResponse(
+                            call: Call<PojoCreateCategory>,
+                            response: Response<PojoCreateCategory>
+                        ) {
+                            CommonMethods.dismissProgressDialog()
+                            Log.d("code", response.code().toString())
+                            if (response.body() != null && response.isSuccessful) {
+                                CommonMethods.showToastMessage(
+                                    requireContext(),
+                                    response.body()!!.message
+                                )
+                                val intent = Intent(Constants.INTENT_FILTER_UPDATE_LIST)
+                                LocalBroadcastManager.getInstance(context!!).sendBroadcast(intent)
+                                dismiss()
+
+                            } else {
+                                CommonMethods.dismissProgressDialog()
+                                CommonMethods.showErrorMessage(
+                                    context!!,
+                                    response.errorBody()!!,
+                                    response.code().toString(),
+                                    requireActivity(),
+                                    requireFragmentManager()
+                                )
+                                dismiss()
+                            }
+                        }
+                    })
+            }
+
+
+        }
+    }
+
+    private fun pictureOption() {
+        val options =
+            arrayOf<CharSequence>(
+                getString(R.string.takePhoto),
+                getString(R.string.chooseFromGallery),
+                getString(R.string.cancel)
+            )
+        val builder: AlertDialog.Builder = AlertDialog.Builder(context)
+        builder.setTitle(getString(R.string.addPhoto))
+        builder.setItems(options, DialogInterface.OnClickListener { dialog, item ->
+            when {
+                options[item] == getString(R.string.takePhoto) -> {
+                    val intent = Intent(MediaStore.ACTION_IMAGE_CAPTURE)
+                    var f: File? = null
+                    try {
+                        f = CommonMethods.setUpPhotoFile(requireContext())
+                        mImagePath = f!!.absolutePath
+                        val imageUri = FileProvider.getUriForFile(
+                            requireContext(),
+                            requireActivity().packageName.toString() + ".provider",  //(use your app signature + ".provider" )
+                            f
+                        )
+                        intent.putExtra(
+                            MediaStore.EXTRA_OUTPUT,
+                            imageUri
+                        )
+                    } catch (e: IOException) {
+                        e.printStackTrace()
+                        f = null
+                        mImagePath = null!!
+                    }
+                    startActivityForResult(
+                        intent,
+                        1
+                    )
+
+                }
+                options[item] == getString(R.string.chooseFromGallery) -> {
+                    val intent = Intent(
+                        Intent.ACTION_PICK,
+                        MediaStore.Images.Media.EXTERNAL_CONTENT_URI
+                    )
+                    startActivityForResult(intent, 2)
+                }
+                options[item] == getString(R.string.cancel) -> {
+                    dialog.dismiss()
+                }
+            }
+        })
+        builder.show()
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray
+    ) {
+        //called when user presses ALLOW or DENY from Permission Request Popup
+        when (requestCode) {
+            Constants.PERMISSION_CODE -> {
+                if (grantResults.isNotEmpty() && grantResults[0] ==
+                    PackageManager.PERMISSION_GRANTED && grantResults[1] == PackageManager.PERMISSION_GRANTED
+                ) {
+                    //permission from popup was granted
+                    pictureOption()
+                } else {
+                    //permission from popup was denied
+                    CommonMethods.showToastMessage(
+                        requireContext(),
+                        getString(R.string.toastMsgPermissionDenied)
+                    )
+
+                }
+            }
+        }
+    }
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+//        called when image was captured from camera intent
+        if (resultCode == Activity.RESULT_OK) {
+            if (requestCode == Constants.REQUEST_CODE_CAMERA) {
+                if (CommonMethods.getfile(mImagePath) != null) {
+                    imageFile = CommonMethods.saveImageToExternalStorage(
+                        CommonMethods.getfile(mImagePath)!!
+                        , requireContext()
+                    )
+                    ivCategory.setPadding(0, 0, 0, 0)
+                    GlideApp.with(this)
+                        .load(imageFile)
+                        .into(ivCategory)
+                }
+                if (imageFile != null) {
+                    CommonMethods.showProgressDialog(requireContext())
+                    val fileRequestBody = imageFile!!.asRequestBody("image/jpeg".toMediaTypeOrNull())
+                    RestClient.get().uploadPicture(
+                        MultipartBody.Part.createFormData(
+                            "file",
+                            imageFile!!.name,
+                            fileRequestBody
+                        )
+                    ).enqueue(object : Callback<PojoUpload> {
+                        override fun onFailure(call: Call<PojoUpload>, t: Throwable) {
+                            CommonMethods.dismissProgressDialog()
+                            Log.d("code", t.message!!)
+                        }
+
+                        override fun onResponse(
+                            call: Call<PojoUpload>,
+                            response: Response<PojoUpload>
+                        ) {
+                            CommonMethods.dismissProgressDialog()
+                            Log.d("code", response.code().toString())
+                            if (response.body() != null && response.isSuccessful) {
+                                fileName = response.body()!!.file
+                            } else {
+                                CommonMethods.showErrorMessage(
+                                    context!!,
+                                    response.errorBody()!!,
+                                    response.code().toString(),
+                                    requireActivity(),
+                                    requireFragmentManager()
+                                )
+                            }
+                        }
+                    })
+
+                }
+            } else if (requestCode == Constants.REQUEST_CODE_GALLERY) {
+                if (data != null) {
+                    val selectedImage = data.data
+                    Log.d("image", "here")
+                    val filePathColumn = arrayOf(MediaStore.Images.Media.DATA)
+                    val cursor = requireContext().contentResolver.query(
+                        selectedImage!!,
+                        filePathColumn, null, null, null
+                    )
+                    cursor?.moveToFirst()
+                    val columnIndex = cursor?.getColumnIndex(filePathColumn[0])
+                    val picturePath = cursor?.getString(columnIndex!!)
+                    if (CommonMethods.getfile(picturePath) != null) {
+                        imageFile = CommonMethods.saveImageToExternalStorage(
+                            CommonMethods.getfile(picturePath)!!
+                            , requireContext()
+                        )
+                        ivCategory.setPadding(0, 0, 0, 0)
+                        GlideApp.with(this)
+                            .load(imageFile)
+                            .into(ivCategory)
+                    }
+                    cursor?.close()
+                    if (imageFile != null) {
+                        CommonMethods.showProgressDialog(requireContext())
+                        val fileRequestBody = imageFile!!.asRequestBody("image/jpeg".toMediaTypeOrNull())
+                        RestClient.get().uploadPicture(
+                            MultipartBody.Part.createFormData(
+                                "file",
+                                imageFile!!.name,
+                                fileRequestBody
+                            )
+                        ).enqueue(object : Callback<PojoUpload> {
+                            override fun onFailure(call: Call<PojoUpload>, t: Throwable) {
+                                CommonMethods.dismissProgressDialog()
+                                Log.d("code", t.message!!)
+                            }
+
+                            override fun onResponse(
+                                call: Call<PojoUpload>,
+                                response: Response<PojoUpload>
+                            ) {
+                                CommonMethods.dismissProgressDialog()
+                                Log.d("code", response.code().toString())
+                                if (response.body() != null && response.isSuccessful) {
+                                    fileName = response.body()!!.file
+                                } else {
+                                    CommonMethods.showErrorMessage(
+                                        context!!,
+                                        response.errorBody()!!,
+                                        response.code().toString(),
+                                        requireActivity(),
+                                        requireFragmentManager()
+                                    )
+                                }
+                            }
+                        })
+
+                    }
+                }
+            }
+        }
+    }
+
+}

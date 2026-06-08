@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_marginTop="8dp"
+    android:orientation="horizontal"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/ivProfilePic"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_weight="0"
+        android:layout_marginVertical="6dp"
+        android:background="@drawable/circular_placeholder" />
+    <TextView
+        android:id="@+id/tvProfilePic"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_weight="0"
+        android:layout_marginVertical="6dp"
+        android:background="@drawable/circle"
+        android:textColor="@color/primaryTextColor"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:visibility="gone"
+        />
+
+    <RelativeLayout
+        android:id="@+id/llComment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="6dp"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/comment_bg"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvName"
+            style="@style/Body1TextView"
+            android:layout_marginTop="12dp"
+            android:paddingStart="12dp"
+            android:text="@string/userName"
+            android:textColor="@color/primaryTextColor" />
+
+        <TextView
+            android:id="@+id/tvComment"
+            style="@style/Body1TextView"
+            android:layout_marginBottom="12dp"
+            android:layout_below="@id/tvName"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/proximanova_regular"
+            android:paddingHorizontal="12dp"
+            android:text="@string/thanksForSharing"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
+
+        <TextView
+            android:id="@+id/tvTime"
+            style="@style/Body1TextView"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/proximanova_regular"
+            android:paddingEnd="12dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:text="@string/commentTime" />
+    </RelativeLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cvAddUser"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/profile_texts_bg"
+        android:paddingBottom="12dp">
+
+        <ImageView
+            android:id="@+id/ivUser"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginHorizontal="12dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/circular_placeholder" />
+        <TextView
+            android:id="@+id/tvUser"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginHorizontal="12dp"
+            android:layout_centerVertical="true"
+            android:fontFamily="@font/proxima_nova_bold"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            android:textColor="@color/primaryTextColor"
+            android:background="@drawable/circle"
+            android:visibility="gone"
+            android:src="@drawable/circular_placeholder" />
+
+        <TextView
+            android:id="@+id/tvUserName"
+            style="@style/Body1TextView"
+            android:layout_toRightOf="@id/ivUser"
+            android:layout_marginTop="18dp"
+            android:text="@string/nameHintSupplier"
+            android:inputType="textCapWords"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/primaryTextColor" />
+        <TextView
+            android:id="@+id/tvPhone"
+            style="@style/Body1TextView"
+            android:layout_alignParentEnd="true"
+            android:layout_marginVertical="12dp"
+            android:paddingEnd="12dp"
+            android:drawableStart="@drawable/call_suppliers"
+            android:gravity="center_vertical"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/greenColor" />
+        <TextView
+            android:id="@+id/tvUserEmail"
+            style="@style/Body1TextView"
+            android:layout_below="@id/tvUserName"
+            android:layout_alignStart="@id/tvUserName"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/proximanova_regular"
+            android:text="@string/supplierEmail"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
+
+
+        <ImageView
+            android:id="@+id/ivDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="38dp"
+            android:paddingEnd="16dp"
+            android:src="@drawable/delete_suppliers" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

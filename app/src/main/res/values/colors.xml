@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#262626</color>
+    <color name="colorPrimaryDark">#262626</color>
+    <color name="colorAccent">#FF2935</color>
+    <color name="primaryTextColor">#262626</color>
+    <color name="secondaryTextColor">#666666</color>
+    <color name="hintTextColor">#999999</color>
+    <color name="colorRedOpacity">#66FF2935</color>  <!--66 for opacity 40%-->
+    <color name="splashColor">#0DFF2935</color>
+    <color name="strokeColor">#D8D8D8</color>
+    <color name="tabTextColor">#5F5D5F</color>
+    <color name="greenColor">#3F9F3F</color>
+    <color name="colorRed25Opacity">#FFC9CC</color>
+    <color name="red100Opacity">#FFBEC2</color>
+    <color name="lineColorTableLayout">#707070</color>
+    <color name="tableRowColor">#F3F3F3</color>
+    <color name="yellowColor">#CFC916</color>
+    <color name="commentEditTextColor">#F2F2F2</color>
+    <color name="selectedNotificationMsgColor">#4E4848</color>
+    <color name="pinkColor">#ffadad</color>
+    <color name="orangeColor">#ffd6a5</color>
+    <color name="yellowColorImg">#fdffb6</color>
+    <color name="greenColorImg">#caffbf</color>
+    <color name="blueColor">#a0c4ff</color>
+    <color name="purpleColor">#ffc6ff</color>
+    <color name="greyColor">#D9D9D9</color>
+    <color name="white">#ffffff</color>
+
+</resources>

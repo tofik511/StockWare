@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rlHeader"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:paddingHorizontal="20dp">
+    <TextView
+        android:id="@+id/tvHeading"
+        style="@style/SubheadTextView"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="4dp"
+        android:textColor="@color/primaryTextColor"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="12dp"/>
+    <ImageView
+        android:id="@+id/ivDropDown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="4dp"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:src="@drawable/arrow_down_filter"/>
+    <View
+        android:id="@+id/dividerLine"
+        android:layout_width="match_parent"
+        android:layout_below="@id/tvHeading"
+        android:layout_height="1dp"
+        android:background="@color/hintTextColor"/>
+
+</RelativeLayout>

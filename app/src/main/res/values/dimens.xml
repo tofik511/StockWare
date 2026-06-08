@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="editTextHeight">42dp</dimen>
+    <dimen name="tableRowHeight">48dp</dimen>
+    <dimen name="buttonHeight">42dp</dimen>
+    <dimen name="defaultPadding">16dp</dimen>
+    <dimen name="dividerHeight">1px</dimen>
+</resources>

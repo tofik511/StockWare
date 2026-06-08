@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".fragments.AddUserFragment">
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:background="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:elevation="8dp">
+
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+<!--    <include layout="@layout/common_toolbar" />-->
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:paddingTop="8dp">
+
+        <ImageView
+            android:id="@+id/ivProfilePic"
+            android:visibility="gone"
+            android:layout_width="102dp"
+            android:layout_height="102dp"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/pic_bg_red_stroke"
+            android:padding="6dp"
+            android:src="@drawable/circular_placeholder" />
+        <TextView
+            android:id="@+id/tvProfilePic"
+            android:layout_width="102dp"
+            android:layout_height="102dp"
+            android:fontFamily="@font/proxima_nova_bold"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            android:textColor="@color/primaryTextColor"
+            android:background="@drawable/circle"
+
+            android:padding="6dp" />
+
+        <ImageView
+            android:id="@+id/ivChoosePic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignEnd="@id/ivProfilePic"
+            android:layout_alignBottom="@id/ivProfilePic"
+            android:background="@drawable/circular_placeholder"
+            android:backgroundTint="@android:color/white"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:src="@drawable/add_image_my_account" />
+
+
+    </RelativeLayout>
+
+    <TextView
+        style="@style/SubheadTextView"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:text="@string/uploadProfilePic" />
+
+    <TextView
+        android:id="@+id/tvName"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="40dp"
+        android:text="@string/name"
+        android:textAllCaps="true" />
+
+
+    <EditText
+        android:id="@+id/etName"
+        style="@style/ProximaEditText"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="2dp"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890 _-."
+        android:drawableEnd="@drawable/name_add_supplier"
+        android:hint="@string/nameHint"
+        android:inputType="text"
+        android:maxLength="30"
+        android:theme="@style/EditTextTheme" />
+    <TextView
+        android:id="@+id/tvCompany"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="40dp"
+        android:text="@string/companyName"
+        android:textAllCaps="true" />
+
+
+    <EditText
+        android:id="@+id/etCompanyName"
+        style="@style/ProximaEditText"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="2dp"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890 _-."
+        android:drawableEnd="@drawable/company_name_sign_up"
+        android:hint="@string/nameHint"
+        android:inputType="textCapWords"
+        android:maxLength="30"
+        android:theme="@style/EditTextTheme" />
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvEmail"-->
+<!--        style="@style/Body1TextView"-->
+<!--        android:layout_marginStart="28dp"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        android:text="@string/email"-->
+<!--        android:textAllCaps="true" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/etEmail"-->
+<!--        style="@style/ProximaEditText"-->
+<!--        android:layout_marginHorizontal="20dp"-->
+<!--        android:layout_marginTop="2dp"-->
+<!--        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890@.+ -_*"-->
+<!--        android:drawableEnd="@drawable/mail_supplier"-->
+<!--        android:hint="@string/emailHint"-->
+<!--        android:inputType="textEmailAddress"-->
+<!--        android:maxLength="70"-->
+<!--        android:singleLine="true"-->
+<!--        android:theme="@style/EditTextTheme" />-->
+
+    <TextView
+        android:id="@+id/tvPhoneNumber"
+        style="@style/Body1TextView"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="28dp"
+        android:text="@string/phoneNumber"
+        android:textAllCaps="true" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="28dp"
+        android:layout_marginTop="2dp"
+        android:orientation="horizontal"
+        >
+        <com.rilixtech.widget.countrycodepicker.CountryCodePicker
+            android:id="@+id/ccpPhoneNumber"
+            android:layout_width="wrap_content"
+            android:layout_weight="0"
+            app:ccp_hideNameCode="true"
+            android:layout_gravity="center_vertical"
+            app:ccp_textSize="16sp"
+            app:ccp_defaultNameCode="AU"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etPhoneNumber"
+            style="@style/ProximaEditText"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:digits="1234567890"
+            android:layout_weight="1"
+            android:singleLine="true"
+            android:drawableEnd="@drawable/phone_number_add_supplier"
+            android:hint="@string/enterPhoneNo"
+            android:theme="@style/EditTextTheme" />
+    </LinearLayout>
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvEmail"-->
+<!--        style="@style/Body1TextView"-->
+<!--        android:layout_marginStart="28dp"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        android:text="@string/email"-->
+<!--        android:textAllCaps="true" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvEmailId"-->
+<!--        style="@style/SubheadTextView"-->
+<!--        android:textColor="@color/primaryTextColor"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:clickable="false"-->
+<!--        android:focusable="false"-->
+<!--        android:layout_marginHorizontal="26dp"-->
+<!--        android:layout_marginTop="6dp"-->
+<!--        android:drawableEnd="@drawable/mail_supplier"-->
+<!--       />-->
+<!--    <View-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="1dp"-->
+<!--        android:layout_marginTop="1dp"-->
+<!--        android:layout_marginHorizontal="26dp"-->
+<!--        android:background="@color/primaryTextColor"/>-->
+
+    <Button
+        android:id="@+id/btnUpdate"
+        style="@style/SolidProximaButton"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="22dp"
+        android:text="@string/update" />
+
+</LinearLayout>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rlOrderDetails"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/orderDetailToolbarHead"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/orderDetailToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/ivFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="20dp"
+            android:padding="8dp"
+            android:src="@drawable/filter_order_detial" />
+
+        <ImageView
+            android:id="@+id/ivEditOrderDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="6dp"
+            android:padding="8dp"
+            android:src="@drawable/edit_order_detial" />
+        <ImageView
+            android:id="@+id/ivDeleteOrder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="6dp"
+            android:padding="8dp"
+            android:src="@drawable/delete_icon" />
+    </androidx.appcompat.widget.Toolbar>
+
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/orderDetailToolbarHead"
+        android:orientation="vertical">
+        <RelativeLayout
+            android:id="@+id/rlDetails"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        <include
+            android:id="@+id/orderDetails"
+            layout="@layout/item_order_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginVertical="12dp" />
+        <Button
+            android:id="@+id/btnDuplicateOrder"
+            style="@style/SolidProximaButton"
+            android:layout_height="32dp"
+            android:layout_width="wrap_content"
+            android:layout_below="@id/orderDetails"
+            android:gravity="center"
+            android:layout_marginStart="20dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:layout_marginVertical="8dp"
+            android:padding="8dp"
+            android:text="@string/duplicateOrder"
+            />
+        <Button
+            android:id="@+id/btnEditTemplate"
+            style="@style/SolidProximaButton"
+            android:layout_toRightOf="@+id/btnDuplicateOrder"
+            android:layout_height="32dp"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:gravity="center"
+            android:layout_below="@id/orderDetails"
+            android:layout_marginStart="12dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:layout_marginVertical="8dp"
+            android:padding="8dp"
+            android:text="@string/editTemplates"
+            />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/rlOrderData"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/tvProducts"
+                style="@style/SubheadTextView"
+                android:fontFamily="@font/proxima_nova_bold"
+                android:paddingStart="20dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/products"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:textColor="@color/secondaryTextColor" />
+
+            <Button
+                android:id="@+id/btnEditDate"
+                style="@style/SolidProximaButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginVertical="8dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_toLeftOf="@id/btnDetails"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="@string/editDate"
+                android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
+
+            <Button
+                android:id="@+id/btnDetails"
+                style="@style/SolidProximaButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginVertical="8dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="20dp"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="@string/showDetails"
+                android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
+            <com.stockware.fragments.TableMainLayout
+                android:id="@+id/tableLayout"
+                android:layout_below="@id/tvProducts"
+                android:layout_marginVertical="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </RelativeLayout>
+    </LinearLayout>
+
+
+
+
+
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvDuplicateOrder"-->
+<!--        style="@style/SubheadTextView"-->
+<!--        android:layout_below="@id/orderDetails"-->
+<!--        android:layout_alignParentEnd="true"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        android:fontFamily="@font/proxima_nova_bold"-->
+<!--        android:paddingEnd="20dp"-->
+<!--        android:text="@string/duplicateOrder"-->
+<!--        android:textAllCaps="true"-->
+<!--        android:textAppearance="@style/TextAppearance.AppCompat.Subhead"-->
+<!--        android:textColor="@color/colorAccent" />-->
+<View
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_below="@id/tvProducts"
+    android:id="@+id/includeTable"/>
+
+    <include
+        android:visibility="gone"
+        layout="@layout/dynamic_table_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:layout_below="@id/tvProducts" />
+
+
+</RelativeLayout>

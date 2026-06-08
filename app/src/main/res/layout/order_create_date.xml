@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="12dp">
+
+    <RelativeLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:paddingBottom="20dp">
+
+        <LinearLayout
+            android:id="@+id/toolbarLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize">
+
+                <TextView
+                    android:id="@+id/tvCenter"
+                    style="@style/TitleTextView"
+                    android:layout_gravity="center"
+                    android:padding="12dp"
+                    android:text="@string/orderFor" />
+
+                <ImageView
+                    android:id="@+id/ivCancelDialog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_gravity="end"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="@dimen/defaultPadding"
+                    android:src="@drawable/delete_selected_date" />
+
+            </androidx.appcompat.widget.Toolbar>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1px"
+                android:layout_marginBottom="8dp"
+                android:background="@color/strokeColor"/>
+
+        </LinearLayout>
+
+
+<!--        <Button-->
+<!--            android:id="@+id/btnSelectDate"-->
+<!--            style="@style/StrokeProximaButton"-->
+<!--            android:layout_below="@id/toolbarLayout"-->
+<!--            android:layout_marginHorizontal="24dp"-->
+<!--            android:layout_marginTop="16dp"-->
+<!--            android:background="@drawable/pay_text_bg"-->
+<!--            android:paddingStart="12dp" />-->
+        <TextView
+            android:id="@+id/btnSelectDate"
+            style="@style/SubheadTextView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/editTextHeight"
+            android:layout_below="@id/toolbarLayout"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/btn_red_stroke_bg"
+            android:drawableEnd="@drawable/date_selected_dates"
+           android:drawableTint="@color/colorAccent"
+            android:drawablePadding="8dp"
+            android:focusable="false"
+            android:textColor="@color/colorAccent"
+            android:fontFamily="@font/proximanova_regular"
+            android:gravity="center"
+            android:hint="@string/startDate"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+        <Button
+            android:id="@+id/btnDone"
+            style="@style/SolidProximaButton"
+            android:layout_below="@id/btnSelectDate"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/create" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

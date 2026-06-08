@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "253435670302",
+    "firebase_url": "https://stockware-ff494.firebaseio.com",
+    "project_id": "stockware-ff494",
+    "storage_bucket": "stockware-ff494.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253435670302:android:1c37d61f41bb1575dea30f",
+        "android_client_info": {
+          "package_name": "com.stockware"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "253435670302-5u01hpg6tgqprek6q0cb2b0u1vaf96v0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.stockware",
+            "certificate_hash": "2e6b2b45e2fa9211fc3fd2dab16be0dd2b62dff6"
+          }
+        },
+        {
+          "client_id": "253435670302-a90mj4mcab4nhak8gh2njs84nig46sa4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBivkUqp-AVZkGIGAZbKC54y8i2491x__E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "253435670302-a90mj4mcab4nhak8gh2njs84nig46sa4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "253435670302-mkc7j2a94hrfobuhk8gd4j3n9f5v9o56.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.henceforth.viral"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

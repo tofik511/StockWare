@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cvAddCategories"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="6dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/profile_texts_bg">
+
+        <ImageView
+            android:id="@+id/ivCategory"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginVertical="16dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="12dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/rectangle_placeholder" />
+
+        <TextView
+            android:id="@+id/tvImage"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginVertical="16dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="@font/proxima_nova_bold"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            android:textColor="@color/primaryTextColor"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvCategoryTitle"
+            style="@style/TitleTextView"
+            android:layout_marginTop="24dp"
+            android:layout_toRightOf="@id/ivCategory"
+            android:text="@string/fruits" />
+
+        <ImageView
+            android:id="@+id/ivDeleteCategory"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/account_icons_bg"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:layout_below="@id/tvCategoryTitle"
+            android:src="@drawable/delete_category" />
+
+        <ImageView
+            android:id="@+id/ivEditCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvCategoryTitle"
+            android:layout_marginHorizontal="12dp"
+            android:layout_marginTop="12dp"
+            android:layout_toStartOf="@id/ivDeleteCategory"
+            android:background="@drawable/account_icons_bg"
+            android:elevation="4dp"
+            android:padding="8dp"
+            android:src="@drawable/edit_category" />
+
+        <Button
+            android:id="@+id/btnViewProducts"
+            style="@style/CategoriesButton"
+            android:layout_height="28dp"
+            android:layout_below="@id/tvCategoryTitle"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="12dp"
+            android:layout_toRightOf="@id/ivCategory"
+            android:text="@string/viewProducts" />
+
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

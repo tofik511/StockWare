@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+   >
+
+    <include layout="@layout/common_toolbar" />
+
+    <TextView
+        style="@style/SubheadTextView"
+        android:layout_marginTop="16dp"
+        android:textAllCaps="true"
+        android:fontFamily="@font/proxima_nova_bold"
+        android:textColor="@color/primaryTextColor"
+        android:layout_marginStart="20dp"
+        android:text="@string/msgToSend" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="12dp"
+        android:orientation="vertical">
+    <EditText
+        android:id="@+id/etMsg"
+        style="@style/ProximaEditText"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rectangle"
+        android:inputType="none"
+        android:theme="@style/EditTextTheme"
+        android:paddingVertical="8dp"
+        android:paddingHorizontal="4dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="12dp"
+      />
+    <Button
+        android:id="@+id/btnSend"
+        style="@style/SolidProximaButton"
+        android:layout_marginHorizontal="20dp"
+        android:text="@string/send"
+       />
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>

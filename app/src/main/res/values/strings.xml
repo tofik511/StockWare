@@ -1,0 +1,463 @@
+<resources>
+    <string name="app_name">StockWare</string>
+    <string name="manageYourStock">Buying &amp; Tracking Made Simple</string>
+    <string name="next">Next</string>
+    <string name="manageOrderStock">Manage Orders And Stock</string>
+    <string name="dummyMsg">Add your stock, do your stocktake, and control your inventory all in one place.</string>
+    <string name="customiseFields">Manage Your Orders</string>
+    <string name="msg2">Create and customise your orders using the easiest order screens. Send your orders to your suppliers with just a few clicks.Send your orders to your suppliers with just a few clicks.</string>
+    <string name="freeTrial">Try For FREE</string>
+    <string name="msg3">Enjoy a 14 Day free trial using Stockware. You will never use a spreadsheet again!</string>
+    <string name="welcome">Welcome</string>
+    <string name="email">Email</string>
+    <string name="emailHint">Enter email</string>
+    <string name="password">Password</string>
+    <string name="passwordHint">********</string>
+    <string name="forgotPassword">Forgot Password?</string>
+    <string name="forgotPassDialog">Forgot Password</string>
+    <string name="login">Log in</string>
+    <string name="or">Or</string>
+    <string name="signUp">Sign Up</string>
+    <string name="iAccept">I accept the&#160;</string>
+    <string name="termsOfService"> Terms of Service </string>
+    <string name="and"> &#160;and&#160; </string>
+    <string name="privacyPolicy"> Privacy Policy</string>
+    <string name="name">Name</string>
+    <string name="nameHint">Enter name</string>
+    <string name="companyName">Company Name</string>
+    <string name="companyHint">Enter company name</string>
+    <string name="promoCode">Promo Code</string>
+    <string name="promoHint">Enter Promo code</string>
+    <string name="enterEmailForPasswordReset">Please Enter your registered email id and we will send a link to your email id</string>
+    <string name="submit">Submit</string>
+    <string name="payMethod">Payment Method</string>
+    <string name="logOut">Log Out</string>
+    <string name="businessSubscription">Business\nSubscription</string>
+    <string name="enterpriseSubscription">Starter\nSubscription</string>
+    <string name="businessPlanCost">$49.99 per month</string>
+    <string name="unlimitedUsers">Unlimited users</string>
+    <string name="createUseUnlimitedTemp">Create and use Unlimited templates</string>
+    <string name="commentOnOrder"> Comment on orders with your team</string>
+    <string name="emailOrSms">Email or SMS orders to your suppliers</string>
+
+    <string name="unlimitedTemplates">Unlimited templates</string>
+    <string name="enterprisePlanCost">$19.99 per month</string>
+    <string name="threeUser">Up to 3 Users</string>
+    <string name="allowOneTemplate">  Use of Only 1 template of your choice</string>
+    <string name="emailOrder">  Email orders to your suppliers</string>
+    <string name="plzEnterCreditCardMsg">Please enter your credit card details to begin your 14 days trial. Your monthly subscription will be charged after 14 days and you can cancel at any time.</string>
+    <string name="addCreditCard">Add credit card</string>
+    <string name="enterCreditCard">Enter card no.</string>
+    <string name="cvv">CVV</string>
+    <string name="creditExpiryDate">MM/YY</string>
+    <string name="emailVerification">Email Verification</string>
+    <string name="verificationLinkSent">A verification link has been sent on your email. Please verify your email.</string>
+    <string name="done">Done</string>
+    <string name="resendLink">Resend Link</string>
+    <string name="products">Products</string>
+    <string name="order">Order</string>
+    <string name="notification">Notifications</string>
+    <string name="account">Account</string>
+    <string name="myAccount">My Account</string>
+    <string name="categories">Categories</string>
+    <string name="categoriesColon">Categories :</string>
+    <string name="addNewCategory">Add new category</string>
+    <string name="addAUser">Add User</string>
+    <string name="mySubscription">My Subscription</string>
+    <string name="addSupplier">Add Supplier</string>
+    <string name="editSupplier">Edit Supplier</string>
+    <string name="changePassword">Change Password</string>
+    <string name="subscriptionRenew">Will renew on&#160;</string>
+    <string name="subscriptionExpire">Will expire on&#160;</string>
+    <string name="trialExpire">Your trial period will expire on&#160;</string>
+    <string name="nameAccount">Denial Rozar</string>
+    <string name="mailId">stockware888@gmail.com</string>
+    <string name="toastMsgPermissionDenied">You denied the Permissions</string>
+    <string name="takePhoto">Take Photo</string>
+    <string name="chooseFromGallery">Choose from Gallery</string>
+    <string name="cancel">Cancel</string>
+    <string name="addPhoto">Add Photo</string>
+    <string name="uploadProfilePic">Upload Profile Image</string>
+    <string name="userName">User Name</string>
+    <string name="supplierName">Supplier Name</string>
+    <string name="supplierCompany">Supplier Company</string>
+    <string name="phoneNumber">Phone Number</string>
+    <string name="nameHintSupplier">Jonas Kahnwald</string>
+    <string name="emailHintSupplier">Jonas Kahnwald888@gmail.com</string>
+    <string name="hintPhoneNo">888241621</string>
+    <string name="enterPhoneNo">Enter Phone Number</string>
+    <string name="passingBundle">viewType</string>
+    <string name="chooseBasicPlan">choose basic Plan</string>
+    <string name="chooseAdvancePlan">choose advance plan</string>
+    <string name="currentlyUsingThisCard">You are currently using this card</string>
+    <string name="change">Change</string>
+    <string name="planRenewDate">Your plan will renew on&#160;</string>
+    <string name="planExpiryDate">Your plan will expire on&#160;</string>
+    <string name="cardNo">XXXX-XXXX-XXXX-</string>
+    <string name="logoutDialogMsg">Are you sure you want to log out?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="currentPass">Current Password</string>
+    <string name="newPass">New password</string>
+    <string name="subscription">Subscription</string>
+    <string name="update">update</string>
+    <string name="number">837887784</string>
+    <string name="xyzSupplier">XYZ suppliers</string>
+    <string name="supplierEmail">vikrantthakur@gmail.com</string>
+    <string name="suppliers">Suppliers</string>
+    <string name="users">Users</string>
+    <string name="fruits">Fruits</string>
+    <string name="viewProducts">VIEW PRODUCTS</string>
+    <string name="editTemplates">Edit Template</string>
+    <string name="addCategory">Add Category</string>
+    <string name="editCategory">Edit Category</string>
+    <string name="enterCategoryName">Enter category name</string>
+    <string name="confirm">Confirm</string>
+    <string name="fourTemplatesMsg">For your business, we have designed four templates for you. You can select one template to get started or create a new one from scratch!</string>
+    <string name="template">Template</string>
+    <string name="create">Create</string>
+    <string name="chooseTemplate">Choose Template</string>
+    <string name="addProductName">Add Product Name</string>
+    <string name="addNewField">Add New Field</string>
+    <string name="fields">Fields</string>
+    <string name="product">Product</string>
+    <string name="price">Price</string>
+    <string name="qtyInStock">Qty in stock</string>
+    <string name="qtyReceived">Qty received</string>
+    <string name="quantity">Quantity</string>
+    <string name="nameOfField">Name of field</string>
+    <string name="fieldType">Field Type</string>
+    <string name="select">Select</string>
+    <string name="selected">Selected</string>
+    <string-array name="fieldsList">
+        <item>Product</item>
+        <item>Price</item>
+        <item>Quantity</item>
+        <item>Product</item>
+        <item>Price</item>
+        <item>Quantity</item>
+    </string-array>
+    <string-array name="fieldsListHeader">
+        <item>Product</item>
+        <item>Quantity</item>
+        <item>Action</item>
+        <item>Action</item>
+    </string-array>
+    <string-array name="fieldsListValues">
+        <item>Product</item>
+        <item>Quantity</item>
+        <item>Delete</item>
+        <item>Duplicate</item>
+    </string-array>
+    <string-array name="fieldTypesList">
+        <item>Text</item>
+        <item>Number</item>
+        <item>Boolean</item>
+        <item>Price</item>
+    </string-array>
+    <string name="editFieldName">Edit Field Name</string>
+    <string name="deleteCategory">Delete Category</string>
+    <string name="deleteCategoryMsg">Are you sure you want to delete this category?</string>
+    <string name="addNewProduct">Add new product</string>
+    <string name="clearAllQuantities">Clear All Quantities</string>
+    <string name="coldDrinks">Cold Drinks</string>
+    <string name="myOrders">My Orders</string>
+    <string name="selectDates">Select Dates</string>
+    <string name="all">All</string>
+    <string name="orderDate">Order Date</string>
+    <string name="orderFor">Order For</string>
+    <string name="status">Status</string>
+    <string name="completed">Completed</string>
+    <string name="comments">&#160;Comments</string>
+    <string name="sendSupplier">Send to Supplier</string>
+    <string name="orderSendSupplier">Order sent to supplier</string>
+    <string name="inProgress">In - Progress</string>
+    <string name="startDate">start date</string>
+    <string name="endDate">end date</string>
+    <string-array name="orderHistoryType">
+        <item>All</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+    </string-array>
+    <string name="thanksForSharing">Thanks for sharing</string>
+    <string name="commentTime">18 w</string>
+    <string name="hintAddComment">Add a comment</string>
+    <string name="selectProducts">Select Products</string>
+    <string name="selectSupplier">Select Supplier</string>
+    <string name="cocaCola">Coca cola</string>
+    <string name="orderDetail">Order Detail</string>
+    <string name="filter">Filter</string>
+    <string name="refineBy">Refine By</string>
+    <string name="sortBy">Sort By</string>
+    <string name="clearAll">Clear All</string>
+    <string name="wheatAvail">Wheat Now Available</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="notificationMsg">Your previously ordered item Wheat is now available at store. You can order now.</string>
+    <string name="justNow">Just Now</string>
+    <string name="datePattern">EEE, dd MMM yyyy</string>
+    <string name="createOrder">Create Order</string>
+    <string name="addProduct">Add product</string>
+    <string name="date">12 Jan 2020</string>
+    <string-array name="createOrderHeader">
+        <item>Category</item>
+        <item>Product</item>
+        <item>Required</item>
+        <item>Full Purchased</item>
+        <item>Price</item>
+        <item>Received</item>
+        <item>Units</item>
+        <item>Supplier</item>
+        <item>Cost Price($)</item>
+        <item>Notes</item>
+    </string-array>
+    <string-array name="createOrderFields">
+        <item>Select</item>
+        <item>Select</item>
+        <item>Eg. 10</item>
+        <item>Yes</item>
+        <item>Price</item>
+        <item>Eg 10</item>
+        <item>Select</item>
+        <item>Select</item>
+        <item>Eg 10</item>
+    </string-array>
+    <string-array name="categoryTypes">
+        <item>Fruits</item>
+        <item>Vegetables</item>
+        <item>Cold drinks</item>
+        <item>Chocolates</item>
+    </string-array>
+    <string-array name="sortBy">
+        <item>Categories (A-Z)</item>
+        <item>Categories (Z-A)</item>
+        <item>Products (A-Z)</item>
+        <item>Products (Z-A)</item>
+        <item>Received (lowest-highest)</item>
+        <item>Received (highest-lowest)</item>
+        <item>Purchased (lowest-highest)</item>
+        <item>Purchased (highest-lowest)</item>
+        <item>Required (lowest-highest)</item>
+        <item>Required (highest-lowest)</item>
+    </string-array>
+
+    <string name="catAsc">Categories (A-Z)</string>
+    <string name="catDsc">Categories (Z-A)</string>
+    <string name="proAsc">Products (A-Z)</string>
+    <string name="proDsc">Products (Z-A)</string>
+    <string name="recAsc">Received (lowest-highest)</string>
+    <string name="recDsc">Received (highest-lowest)</string>
+    <string name="purAsc">Purchased (lowest-highest)</string>
+    <string name="purDsc">Purchased (highest-lowest)</string>
+    <string name="reqAsc">Required (lowest-highest)</string>
+    <string name="reqDsc">Required (highest-lowest)</string>
+    <string-array name="unitsOrder">
+        <item>Box</item>
+        <item>Bag</item>
+        <item>Tray</item>
+        <item>Kg</item>
+        <item>Each</item>
+        <item>Bunch</item>
+        <item>Bin</item>
+        <item>Dozen</item>
+        <item>Punnets</item>
+    </string-array>
+    <string-array name="trueFalse">
+        <item>True</item>
+        <item>False</item>
+    </string-array>
+    <string name="anyPromoCode">If you have any promo code then please enter it below</string>
+    <string name="enterPromoCode">Enter Promo Code</string>
+    <string name="apply">Apply</string>
+    <string name="commentCount">14&#160;</string>
+    <string name="notPurchased">Not Purchased</string>
+    <string name="received">Received</string>
+    <string name="notReceived">Not Received</string>
+    <string name="enterName">Enter Name</string>
+    <string name="networkErrorMsg">Check your network connection.</string>
+    <string name="enterNameMsg">Please enter name.</string>
+    <string name="enterEmailMsg">Enter valid email id.</string>
+    <string name="plzEnterEmail">Please enter email id.</string>
+    <string name="passLenMsg">Password length must be 8.</string>
+    <string name="enterCompanyNameMsg">Please enter company name.</string>
+    <string name="userList">User List</string>
+    <string name="emailNotVerifiedMSg">Email id not verified.</string>
+    <string name="oldPassMsg">Please enter old password.</string>
+    <string name="newPassMsg">Please enter new password.</string>
+    <string name="supplierNameMsg">Please enter supplier name.</string>
+    <string name="supplierCompanyMsg">Please enter company name.</string>
+    <string name="enterValidMobile">Please enter valid mobile number.</string>
+    <string name="deleteUser">Delete User</string>
+    <string name="deleteTemp">Delete Template</string>
+    <string name="deleteSupplier">Delete Supplier</string>
+    <string name="deleteUserMsg">Are you sure you want to delete this User?</string>
+    <string name="deleteSupplierMsg">Are you sure you want to delete this Supplier?</string>
+    <string name="noAddedUsers">No Added Users</string>
+    <string name="enterCompanyName">Enter Company Name</string>
+    <string name="enterCardHolderName">Enter Card Holder Name</string>
+    <string name="enterCardNumber">Enter Card Number</string>
+    <string name="expiryValidityDate">Expiry/Validity Date</string>
+
+    <string name="delete">Delete</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="cardNoLength">Card number length must be 16.</string>
+    <string name="cvvMsg">Cvv must be of 3 digits.</string>
+    <string name="promoMsg">Promo code length must be 6.</string>
+    <string name="productName">Product Name</string>
+    <string name="enterAllProductsMsg">Please enter all products name.</string>
+
+    <string name="addNewCard">Add New Card</string>
+    <string name="saveCard">Save Card</string>
+    <string name="validMonth">Please enter valid month.</string>
+    <string name="validYear">Year cannot be in past.</string>
+    <string name="enterValidValue">Please enter valid Value.</string>
+    <string name="dateMsg">Please enter card expiration  date.</string>
+    <string name="currentPlan">Current Plan</string>
+    <string name="discount">Discount</string>
+    <string name="payToPay">Payment to Pay</string>
+    <string name="disCoupon">This discount coupon will be applicable for one time on next payment.</string>
+    <string name="promoCodeMsg">Do you want to apply this coupon?</string>
+    <string name="check">Check</string>
+    <string name="edit">Edit</string>
+    <string name="timeOutMsg">Something went wrong.</string>
+    <string name="fieldTypeMsg">Please select field type.</string>
+    <string name="text">Text</string>
+    <string name="booleanT">Boolean</string>
+    <string name="numberType">Number</string>
+    <string name="save">Save</string>
+    <string name="noProductExist">No product exist under this category.</string>
+    <string name="selectCategoryFirst">Please select category first.</string>
+    <string name="endDateMsg">End date must be greater than start date.</string>
+    <string name="addComment">Add Comment</string>
+    <string name="comment">&#160;Comment</string>
+    <string name="enterCommentMsg">Please enter comment.</string>
+    <string name="plzEnterAllFields">Please enter data in all fields.</string>
+    <string name="noProductUnderThisCat">No products under this category.</string>
+    <string name="noNotifications">You don"'"t have any notifications.</string>
+    <string name="upgradePlanToAddUser">Please upgrade your plan to add more than 3 users.</string>
+    <string name="noOrderYet">You haven"'"t created any order yet.</string>
+    <string name="noUsersYet">You don"'"t have any user.</string>
+    <string name="noSupplierYet">You don"'"t have any supplier.</string>
+    <string name="noNotificationsYet">You don"'"t have any notifications.</string>
+    <string name="categoryFieldIsEmpty">Category field is empty</string>
+    <string name="productFieldIsEmpty">Product field is empty</string>
+    <string name="qtyOrderFieldIsEmpty">QTY Order field is empty</string>
+    <string name="qtyPurchasedFieldIsEmpty">QTY Purchased field is empty</string>
+    <string name="qtyReceivedFieldIsEmpty">QTY Received field is empty</string>
+    <string-array name="colors">
+        <item>Pink</item>
+        <item>Orange</item>
+        <item>Yellow</item>
+        <item>Green</item>
+        <item>Blue</item>
+        <item>Purple</item>
+        <item>Grey</item>
+        <item>White</item>
+    </string-array>
+    <string name="deleteMsg">Do you want to delete&#160;</string>
+    <string name="deleteTemplate">Are you sure you want to delete this template?</string>
+    <string name="fromSupplierList">&#160;from supplier list?</string>
+    <string name="fromUserList">&#160;from user list?</string>
+    <string name="usingSamePLan">You are currently using same plan.</string>
+    <string name="orderInProgress">Order in progress.</string>
+    <!--    <string name="orderReceived">Order received.</string>-->
+    <string name="orderReceived">Order completed.</string>
+    <string name="plzSelectProduct">Please select at least one product.</string>
+    <string name="youHaveNoOrder">You have no order under applied filters.</string>
+    <string name="emailSendToSupplier">Order sent to supplier.</string>
+
+    <string name="duplicateOrder">Duplicate Order</string>
+    <string name="duplicateOrderMsg">Do you want to use same quantities from your last order as well?</string>
+    <string name="nothingToUpdate">Nothing to update</string>
+    <string name="youShouldDeleteUser">You can"'"t have users more than three,please delete users to change plan.</string>
+    <string name="paymentNotDone">Payment not done, please ask your owner to do payment to continue using this app.</string>
+    <string name="noSupplier">No Supplier</string>
+    <string name="editTemplateMsg">Making changes in the template may affect the previously created orders and the new orders will be created according to the updated template.</string>
+    <string name="plzAddProductToUpadte">Please add product to update</string>
+    <string name="color">Color</string>
+    <string name="available">Available</string>
+    <string name="units">Units</string>
+    <string name="required">Required</string>
+    <string name="requiredColon">Required :</string>
+    <string name="trueCheckbox">True</string>
+    <string name="falseCheckbox">False</string>
+    <string name="enter">Enter</string>
+    <string name="notSelected">Not Selected</string>
+    <string name="deleteOrder">Delete Order</string>
+    <string name="deleteOrderMsg">Do you want to delete this order?</string>
+    <string name="send">Send</string>
+    <string name="supplierText">Please enter direct contact details for your supplier or salesman you wish to send orders to</string>
+    <string name="sendSupplierMsg">Send Supplier</string>
+    <string name="msgToSend">Message to Send</string>
+    <string name="plzEnterMsg">Please Enter Message.</string>
+    <string name="action">Action</string>
+    <string name="plzEnterValueForQty">Please enter values for quantity required and quantity purchased.</string>
+    <string name="reqIsEmpty">You don"'"t have any required product.</string>
+    <string name="clear">Clear</string>
+    <string name="qtyStock">QTY In Stock</string>
+    <string name="editOrder">Edit order</string>
+    <string name="productUnitsMandatory">Products and units are mandatory fields.</string>
+    <string name="qtyPurchaseRec">Please enter data to create Order.</string>
+    <!--    <string name="qtyPurchaseRec">Please enter quantity order,quantity required and quantity purchased to create Order.</string>-->
+    <!--    <string name="qtyPurchaseRecEdit">Please enter quantity order,quantity required and quantity purchased to edit Order.</string>-->
+    <!--    <string name="qtyPurchaseRecDuplicate">Please enter quantity order,quantity required and quantity purchased to duplicate Order.</string>-->
+    <string name="plzAddCategory">Please add category to Create Order.</string>
+    <string name="helpfaq">Help &amp; FAQ</string>
+    <string name="exitOrderMsg">Are you sure you want to exit without updating the order?</string>
+    <string name="exitApp">Are you sure you want to exit ?</string>
+    <string name="exitOrderMsgCreate">Are you sure you want to exit without creating the order?</string>
+    <string name="sendToSupplier">SEND TO SUPPLIER</string>
+    <string name="ifHavePromoCode">If you have any promo code then please enter it below</string>
+    <string name="youHaveNoSupplier">You have not added any supplier yet.</string>
+    <string name="complete">Complete</string>
+    <string name="noUnitsAdded">You have no units added.</string>
+    <string name="addUnit">Add Unit</string>
+    <string name="plzEnterUnitname">Please enter unit name.</string>
+    <string name="editUnit">Edit Unit</string>
+    <string name="nameExist">Name already exists</string>
+    <string name="unitAdded">Units added successfully.</string>
+    <string name="orderUpdated">Order updated successfully.</string>
+    <string name="noChanges">No changes to update.</string>
+    <string name="deleteUnit">Delete Unit</string>
+    <string name="sureDeleteUnitMsg">Please Note: Deleting a unit may affect your existing products. Are you sure you want to proceed?</string>
+    <string name="del">Delete</string>
+    <string name="noUnitAdded">You haven"'"t added any unit yet.</string>
+
+    <string name="showDetails">Show Details</string>
+    <string name="hideDetails">Hide Details</string>
+    <string name="remove">Remove</string>
+    <string name="unSubscribe">Unsubscribe</string>unSubscribeMsg
+    <string name="unSubscribeMsg">Are you sure you want to unsubscribe</string>
+
+    <string name="serialNo">Sr. No</string>
+    <string name="noteMaxLimit">Note:- Max limit is 200</string>
+    <string name="editProfile">Edit Profile</string>
+    <string name="profileUpdated">Profile updated Successfully</string>
+
+    <string name="width">Width:</string>
+    <string name="px">px</string>
+    <string name="widthOfField">WIDTH OF FIELD</string>
+    <string name="enterWidth">Enter width</string>
+    <string name="pleaseEnterWidthOfField">Please enter width of field</string>
+    <string name="widthMinimum">Width of field must be minimum 40</string>
+
+    <string name="filterBy">Filter By</string>
+    <string name="purchased">Qty Purchased</string>
+    <string name="qtyRequired">Qty Required</string>
+    <string name="qtyReceivedFilter">Qty Received</string>
+    <string name="none">None</string>
+    <string name="noteText">Note: By clicking Yes any unsaved changes will be lost!</string>
+    <string name="clearAllQtyText"> Do you want to clear all the quantities of the products of category </string>
+    <string name="editDate">Edit Date</string>
+    <string name="selectAll">Select All</string>
+    <string name="unselectAll">Unselect All</string>
+    <string name="productEditing">Product Editing : </string>
+    <string name="column">Column : </string>
+    <string name="skip">skip</string>
+    <string name="add">Add</string>
+    <string name="addCard">Add card</string>
+    <string name="trialExpAddCard">Your trial period is expired, Please add your card to continue using StockWare</string>
+    <string name="contactOwner">Your trial period is expired, Please ask your owner to add card .</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

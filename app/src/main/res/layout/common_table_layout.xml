@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/scrollView"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginVertical="12dp">
+
+            <HorizontalScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <TableLayout
+                    android:id="@+id/tlLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <TableRow
+                        android:id="@+id/trHeader"
+                        android:background="@color/colorAccent">
+                        <TextView
+                            android:id="@+id/tvSerialNo"
+                            android:layout_gravity="center_vertical"
+                            android:fontFamily="@font/proxima_nova_bold"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="12dp"
+                            android:text="@string/serialNo"
+                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                            android:textColor="@android:color/white" />
+                        <TextView
+                            android:id="@+id/tvProductHeader"
+                            android:layout_gravity="center_vertical"
+                            android:fontFamily="@font/proxima_nova_bold"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="12dp"
+                            android:text="@string/product"
+                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                            android:textColor="@android:color/white" />
+
+                        <TextView
+                            android:id="@+id/tvQuantityHeader"
+                            android:layout_gravity="center_vertical"
+                            android:fontFamily="@font/proxima_nova_bold"
+                            android:paddingHorizontal="12dp"
+                            android:text="@string/qtyStock"
+                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                            android:textColor="@android:color/white" />
+                        <TextView
+                            android:id="@+id/tvUnits"
+                            android:layout_gravity="center_vertical"
+                            android:fontFamily="@font/proxima_nova_bold"
+                            android:paddingHorizontal="12dp"
+                            android:text="@string/units"
+                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                            android:textColor="@android:color/white" />
+                        <TextView
+                            android:id="@+id/tvColor"
+                            android:layout_gravity="center_vertical"
+                            android:fontFamily="@font/proxima_nova_bold"
+                            android:paddingHorizontal="12dp"
+                            android:text="@string/color"
+                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                            android:textColor="@android:color/white" />
+<!--                        <TextView-->
+<!--                            android:id="@+id/tvAvailability"-->
+<!--                            android:layout_gravity="center"-->
+<!--                            android:fontFamily="@font/proxima_nova_bold"-->
+<!--                            android:paddingHorizontal="24dp"-->
+<!--                            android:text="@string/available"-->
+<!--                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"-->
+<!--                            android:textColor="@android:color/white" />-->
+
+                        <TextView
+                            android:id="@+id/tvActionDelete"
+                            android:layout_gravity="center_vertical"
+                            android:fontFamily="@font/proxima_nova_bold"
+                            android:paddingHorizontal="12dp"
+                            android:text="@string/action"
+                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                            android:textColor="@android:color/white" />
+
+<!--                        <TextView-->
+<!--                            android:id="@+id/tvActionDuplicate"-->
+<!--                            android:layout_gravity="center"-->
+<!--                            android:fontFamily="@font/proxima_nova_bold"-->
+<!--                            android:paddingHorizontal="24dp"-->
+<!--                            android:text="@string/duplicate"-->
+<!--                            android:textAppearance="@style/TextAppearance.AppCompat.Caption"-->
+<!--                            android:textColor="@android:color/white" />-->
+                    </TableRow>
+                </TableLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etFocus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:text="@string/noteMaxLimit"/>
+        <TextView
+            android:id="@+id/tvAddNewProduct"
+            style="@style/Body1TextView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/editTextHeight"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/pay_text_bg"
+            android:drawableStart="@drawable/add_create_order"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:text="@string/addNewProduct"
+            android:textColor="@color/primaryTextColor"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</ScrollView>

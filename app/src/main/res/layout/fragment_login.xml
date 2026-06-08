@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="20dp">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="62dp"
+        android:src="@drawable/logo_welcome" />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        style="@style/TitleTextView"
+        android:layout_below="@id/ivLogo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="@string/welcome"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/tvEmail"
+        style="@style/Body1TextView"
+        android:layout_below="@id/tvWelcome"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="8dp"
+        android:text="@string/email"
+        android:textAllCaps="true" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        style="@style/ProximaEditText"
+        android:layout_below="@id/tvEmail"
+        android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890@.+ -_*"
+        android:drawableEnd="@drawable/mail_supplier"
+        android:hint="@string/emailHint"
+        android:inputType="textEmailAddress"
+        android:maxLength="70"
+        android:singleLine="true"
+        android:theme="@style/EditTextTheme" />
+
+    <TextView
+        android:id="@+id/tvPassword"
+        style="@style/Body1TextView"
+        android:layout_below="@id/etEmail"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"
+        android:textAllCaps="true"
+        android:text="@string/password" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvPassword"
+        app:hintEnabled="false"
+        android:paddingEnd="-6dp"
+        app:passwordToggleDrawable="@drawable/password_eye_toggle"
+        app:passwordToggleEnabled="true"
+        app:passwordToggleTint="@color/colorAccent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etEnterPass"
+            style="@style/ProximaEditText"
+            android:hint="@string/passwordHint"
+            android:maxLength="18"
+            android:singleLine="true"
+            android:inputType="textPassword"
+            android:theme="@style/EditTextTheme" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        style="@style/Body1TextView"
+        android:fontFamily="@font/proximanova_regular"
+        android:textColor="@color/primaryTextColor"
+        android:layout_below="@id/tilPassword"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:text="@string/forgotPassword" />
+
+    <Button
+        android:id="@+id/btnLogIn"
+        style="@style/SolidProximaButton"
+        android:layout_below="@id/tvForgotPassword"
+        android:layout_marginTop="16dp"
+        android:text="@string/login" />
+
+    <TextView
+        android:id="@+id/tvOr"
+        style="@style/Body1TextView"
+        android:layout_below="@id/btnLogIn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginVertical="24dp"
+        android:text="@string/or"
+        android:textAllCaps="true"
+        android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+        android:textColor="@color/secondaryTextColor" />
+
+    <Button
+        android:id="@+id/btnSignUp"
+        style="@style/StrokeProximaButton"
+        android:layout_below="@id/tvOr"
+        android:text="@string/signUp" />
+
+    <TextView
+        android:id="@+id/tvTermsCondition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"
+        android:clickable="true"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+
+</RelativeLayout>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/pay_text_bg"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rlOrderDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvOrderDate"
+            style="@style/SubheadTextView"
+            android:layout_marginVertical="12dp"
+            android:layout_marginStart="20dp"
+            android:text="@string/orderFor"
+            android:textAllCaps="true"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/secondaryTextColor" />
+
+        <View
+            android:id="@+id/hori1"
+            android:layout_width="6dp"
+            android:layout_height="1dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginVertical="18dp"
+            android:background="@color/primaryTextColor" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            style="@style/SubheadTextView"
+            android:layout_below="@id/tvOrderDate"
+            android:layout_marginVertical="12dp"
+            android:layout_marginStart="20dp"
+            android:text="@string/status"
+            android:textAllCaps="true"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/secondaryTextColor" />
+
+        <View
+            android:id="@+id/hori2"
+            android:layout_width="6dp"
+            android:layout_height="1dp"
+            android:layout_below="@id/tvOrderDate"
+            android:layout_centerHorizontal="true"
+            android:layout_marginVertical="18dp"
+            android:background="@color/primaryTextColor" />
+
+        <TextView
+            android:id="@+id/tvCompleted"
+            style="@style/SubheadTextView"
+            android:layout_below="@id/tvStatus"
+            android:layout_marginVertical="12dp"
+            android:layout_marginStart="20dp"
+            android:text="@string/complete"
+            android:textAllCaps="true"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/secondaryTextColor" />
+
+        <View
+            android:id="@+id/hori3"
+            android:layout_width="6dp"
+            android:layout_height="1dp"
+            android:layout_below="@id/tvStatus"
+            android:layout_centerHorizontal="true"
+            android:layout_marginVertical="18dp"
+            android:background="@color/primaryTextColor" />
+
+        <TextView
+            android:id="@+id/tvDate"
+            style="@style/SubheadTextView"
+            android:layout_alignParentEnd="true"
+            android:layout_marginVertical="12dp"
+            android:layout_marginEnd="20dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
+
+        <TextView
+            android:id="@+id/tvStatusValue"
+            style="@style/SubheadTextView"
+            android:layout_below="@id/tvOrderDate"
+            android:layout_alignParentEnd="true"
+            android:layout_marginVertical="12dp"
+            android:layout_marginEnd="20dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+            android:textColor="@color/yellowColor" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchOrderToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="14dp"
+            android:layout_below="@id/tvStatus"
+            android:layout_marginVertical="8dp"
+            android:layout_toStartOf="@id/tvToggleText"
+            android:thumb="@drawable/custom_thumb_switch"
+            app:track="@drawable/custom_switch_order" />
+
+        <TextView
+            android:id="@+id/tvToggleText"
+            style="@style/SubheadTextView"
+            android:layout_below="@id/tvStatus"
+            android:layout_alignParentEnd="true"
+            android:layout_marginVertical="12dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="20dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+             />
+
+        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_below="@id/tvCompleted"
+            android:layout_marginHorizontal="12dp"
+            android:background="@color/strokeColor" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvComments"
+            style="@style/SubheadTextView"
+            android:layout_marginVertical="12dp"
+            android:layout_marginStart="20dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:layout_toLeftOf="@id/vi"
+            android:drawableStart="@drawable/comment_order_detial"
+            android:drawablePadding="8dp"
+            android:gravity="start"
+            android:textAllCaps="true"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+<View
+    android:id="@+id/vi"
+    android:layout_width="10dp"
+    android:layout_height="4dp"
+    android:layout_centerInParent="true"/>
+        <TextView
+            android:id="@+id/tvSendSupplier"
+            style="@style/SubheadTextView"
+            android:layout_gravity="center_vertical"
+            android:gravity="end"
+            android:layout_marginVertical="12dp"
+android:layout_centerVertical="true"
+            android:layout_marginEnd="20dp"
+         android:layout_toEndOf="@id/vi"
+            android:drawableEnd="@drawable/send_supplier_order_detail"
+
+            android:drawablePadding="8dp"
+            android:visibility="gone"
+            android:fontFamily="@font/proxima_nova_bold"
+            android:text="@string/sendSupplier"
+            android:textAllCaps="true"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+            android:textColor="@color/colorAccent" />
+    </RelativeLayout>
+</LinearLayout>

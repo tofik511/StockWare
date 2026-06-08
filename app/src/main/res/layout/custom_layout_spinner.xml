@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/SubheadTextView"
+    android:layout_width="match_parent"
+    android:id="@+id/tvSpinner"
+    android:textColor="@color/hintTextColor"
+    android:layout_height="@dimen/editTextHeight"
+    android:gravity="center_vertical"
+    android:fontFamily="@font/proximanova_regular"
+    android:paddingStart="12dp"
+
+    />
